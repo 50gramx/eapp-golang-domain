@@ -126,6 +126,470 @@ func (x *EAMV8102) GetEamvt8104() *structpb.ListValue {
 	return nil
 }
 
+type EAMV8103 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt8105     string                 `protobuf:"bytes,1,opt,name=eamvt8105,proto3" json:"eamvt8105,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV8103) Reset() {
+	*x = EAMV8103{}
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[2]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV8103) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV8103) ProtoMessage() {}
+
+func (x *EAMV8103) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[2]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV8103.ProtoReflect.Descriptor instead.
+func (*EAMV8103) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescGZIP(), []int{2}
+}
+
+func (x *EAMV8103) GetEamvt8105() string {
+	if x != nil {
+		return x.Eamvt8105
+	}
+	return ""
+}
+
+type EAMV8104 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt8106     int64                  `protobuf:"varint,1,opt,name=eamvt8106,proto3" json:"eamvt8106,omitempty"`
+	Eamvt8107     string                 `protobuf:"bytes,2,opt,name=eamvt8107,proto3" json:"eamvt8107,omitempty"`
+	Eamvt8108     string                 `protobuf:"bytes,3,opt,name=eamvt8108,proto3" json:"eamvt8108,omitempty"`
+	Eamvt8109     string                 `protobuf:"bytes,4,opt,name=eamvt8109,proto3" json:"eamvt8109,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV8104) Reset() {
+	*x = EAMV8104{}
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[3]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV8104) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV8104) ProtoMessage() {}
+
+func (x *EAMV8104) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[3]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV8104.ProtoReflect.Descriptor instead.
+func (*EAMV8104) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescGZIP(), []int{3}
+}
+
+func (x *EAMV8104) GetEamvt8106() int64 {
+	if x != nil {
+		return x.Eamvt8106
+	}
+	return 0
+}
+
+func (x *EAMV8104) GetEamvt8107() string {
+	if x != nil {
+		return x.Eamvt8107
+	}
+	return ""
+}
+
+func (x *EAMV8104) GetEamvt8108() string {
+	if x != nil {
+		return x.Eamvt8108
+	}
+	return ""
+}
+
+func (x *EAMV8104) GetEamvt8109() string {
+	if x != nil {
+		return x.Eamvt8109
+	}
+	return ""
+}
+
+type EAMV8105 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt8110     int64                  `protobuf:"varint,1,opt,name=eamvt8110,proto3" json:"eamvt8110,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV8105) Reset() {
+	*x = EAMV8105{}
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[4]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV8105) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV8105) ProtoMessage() {}
+
+func (x *EAMV8105) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[4]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV8105.ProtoReflect.Descriptor instead.
+func (*EAMV8105) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescGZIP(), []int{4}
+}
+
+func (x *EAMV8105) GetEamvt8110() int64 {
+	if x != nil {
+		return x.Eamvt8110
+	}
+	return 0
+}
+
+type EAMV8106 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt8111     int64                  `protobuf:"varint,1,opt,name=eamvt8111,proto3" json:"eamvt8111,omitempty"`
+	Eamvt8112     string                 `protobuf:"bytes,2,opt,name=eamvt8112,proto3" json:"eamvt8112,omitempty"`
+	Eamvt8113     string                 `protobuf:"bytes,3,opt,name=eamvt8113,proto3" json:"eamvt8113,omitempty"`
+	Eamvt8114     string                 `protobuf:"bytes,4,opt,name=eamvt8114,proto3" json:"eamvt8114,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV8106) Reset() {
+	*x = EAMV8106{}
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[5]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV8106) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV8106) ProtoMessage() {}
+
+func (x *EAMV8106) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[5]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV8106.ProtoReflect.Descriptor instead.
+func (*EAMV8106) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescGZIP(), []int{5}
+}
+
+func (x *EAMV8106) GetEamvt8111() int64 {
+	if x != nil {
+		return x.Eamvt8111
+	}
+	return 0
+}
+
+func (x *EAMV8106) GetEamvt8112() string {
+	if x != nil {
+		return x.Eamvt8112
+	}
+	return ""
+}
+
+func (x *EAMV8106) GetEamvt8113() string {
+	if x != nil {
+		return x.Eamvt8113
+	}
+	return ""
+}
+
+func (x *EAMV8106) GetEamvt8114() string {
+	if x != nil {
+		return x.Eamvt8114
+	}
+	return ""
+}
+
+type EAMV8107 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt8115     string                 `protobuf:"bytes,1,opt,name=eamvt8115,proto3" json:"eamvt8115,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV8107) Reset() {
+	*x = EAMV8107{}
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[6]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV8107) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV8107) ProtoMessage() {}
+
+func (x *EAMV8107) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[6]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV8107.ProtoReflect.Descriptor instead.
+func (*EAMV8107) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescGZIP(), []int{6}
+}
+
+func (x *EAMV8107) GetEamvt8115() string {
+	if x != nil {
+		return x.Eamvt8115
+	}
+	return ""
+}
+
+type EAMV8108 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt8116     int64                  `protobuf:"varint,1,opt,name=eamvt8116,proto3" json:"eamvt8116,omitempty"`
+	Eamvt8117     int64                  `protobuf:"varint,2,opt,name=eamvt8117,proto3" json:"eamvt8117,omitempty"`
+	Eamvt8118     int64                  `protobuf:"varint,3,opt,name=eamvt8118,proto3" json:"eamvt8118,omitempty"`
+	Eamvt8119     string                 `protobuf:"bytes,4,opt,name=eamvt8119,proto3" json:"eamvt8119,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV8108) Reset() {
+	*x = EAMV8108{}
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[7]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV8108) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV8108) ProtoMessage() {}
+
+func (x *EAMV8108) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[7]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV8108.ProtoReflect.Descriptor instead.
+func (*EAMV8108) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescGZIP(), []int{7}
+}
+
+func (x *EAMV8108) GetEamvt8116() int64 {
+	if x != nil {
+		return x.Eamvt8116
+	}
+	return 0
+}
+
+func (x *EAMV8108) GetEamvt8117() int64 {
+	if x != nil {
+		return x.Eamvt8117
+	}
+	return 0
+}
+
+func (x *EAMV8108) GetEamvt8118() int64 {
+	if x != nil {
+		return x.Eamvt8118
+	}
+	return 0
+}
+
+func (x *EAMV8108) GetEamvt8119() string {
+	if x != nil {
+		return x.Eamvt8119
+	}
+	return ""
+}
+
+type EAMV8109 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt8120     int64                  `protobuf:"varint,1,opt,name=eamvt8120,proto3" json:"eamvt8120,omitempty"`
+	Eamvt8121     int64                  `protobuf:"varint,2,opt,name=eamvt8121,proto3" json:"eamvt8121,omitempty"`
+	Eamvt8122     int64                  `protobuf:"varint,3,opt,name=eamvt8122,proto3" json:"eamvt8122,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV8109) Reset() {
+	*x = EAMV8109{}
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[8]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV8109) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV8109) ProtoMessage() {}
+
+func (x *EAMV8109) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[8]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV8109.ProtoReflect.Descriptor instead.
+func (*EAMV8109) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescGZIP(), []int{8}
+}
+
+func (x *EAMV8109) GetEamvt8120() int64 {
+	if x != nil {
+		return x.Eamvt8120
+	}
+	return 0
+}
+
+func (x *EAMV8109) GetEamvt8121() int64 {
+	if x != nil {
+		return x.Eamvt8121
+	}
+	return 0
+}
+
+func (x *EAMV8109) GetEamvt8122() int64 {
+	if x != nil {
+		return x.Eamvt8122
+	}
+	return 0
+}
+
+type EAMV8110 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt8123     int64                  `protobuf:"varint,1,opt,name=eamvt8123,proto3" json:"eamvt8123,omitempty"`
+	Eamvt8124     int64                  `protobuf:"varint,2,opt,name=eamvt8124,proto3" json:"eamvt8124,omitempty"`
+	Eamvt8125     int64                  `protobuf:"varint,3,opt,name=eamvt8125,proto3" json:"eamvt8125,omitempty"`
+	Eamvt8126     string                 `protobuf:"bytes,4,opt,name=eamvt8126,proto3" json:"eamvt8126,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV8110) Reset() {
+	*x = EAMV8110{}
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[9]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV8110) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV8110) ProtoMessage() {}
+
+func (x *EAMV8110) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes[9]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV8110.ProtoReflect.Descriptor instead.
+func (*EAMV8110) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescGZIP(), []int{9}
+}
+
+func (x *EAMV8110) GetEamvt8123() int64 {
+	if x != nil {
+		return x.Eamvt8123
+	}
+	return 0
+}
+
+func (x *EAMV8110) GetEamvt8124() int64 {
+	if x != nil {
+		return x.Eamvt8124
+	}
+	return 0
+}
+
+func (x *EAMV8110) GetEamvt8125() int64 {
+	if x != nil {
+		return x.Eamvt8125
+	}
+	return 0
+}
+
+func (x *EAMV8110) GetEamvt8126() string {
+	if x != nil {
+		return x.Eamvt8126
+	}
+	return ""
+}
+
 var File_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto protoreflect.FileDescriptor
 
 const file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDesc = "" +
@@ -136,7 +600,37 @@ const file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDesc
 	"\bEAMV8102\x12\x1c\n" +
 	"\teamvt8102\x18\x01 \x01(\tR\teamvt8102\x12\x1c\n" +
 	"\teamvt8103\x18\x02 \x01(\tR\teamvt8103\x128\n" +
-	"\teamvt8104\x18\x03 \x01(\v2\x1a.google.protobuf.ListValueR\teamvt8104BhZfgithub.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/epn/epn_wallet/entities;entitiesb\x06proto3"
+	"\teamvt8104\x18\x03 \x01(\v2\x1a.google.protobuf.ListValueR\teamvt8104\"(\n" +
+	"\bEAMV8103\x12\x1c\n" +
+	"\teamvt8105\x18\x01 \x01(\tR\teamvt8105\"\x82\x01\n" +
+	"\bEAMV8104\x12\x1c\n" +
+	"\teamvt8106\x18\x01 \x01(\x03R\teamvt8106\x12\x1c\n" +
+	"\teamvt8107\x18\x02 \x01(\tR\teamvt8107\x12\x1c\n" +
+	"\teamvt8108\x18\x03 \x01(\tR\teamvt8108\x12\x1c\n" +
+	"\teamvt8109\x18\x04 \x01(\tR\teamvt8109\"(\n" +
+	"\bEAMV8105\x12\x1c\n" +
+	"\teamvt8110\x18\x01 \x01(\x03R\teamvt8110\"\x82\x01\n" +
+	"\bEAMV8106\x12\x1c\n" +
+	"\teamvt8111\x18\x01 \x01(\x03R\teamvt8111\x12\x1c\n" +
+	"\teamvt8112\x18\x02 \x01(\tR\teamvt8112\x12\x1c\n" +
+	"\teamvt8113\x18\x03 \x01(\tR\teamvt8113\x12\x1c\n" +
+	"\teamvt8114\x18\x04 \x01(\tR\teamvt8114\"(\n" +
+	"\bEAMV8107\x12\x1c\n" +
+	"\teamvt8115\x18\x01 \x01(\tR\teamvt8115\"\x82\x01\n" +
+	"\bEAMV8108\x12\x1c\n" +
+	"\teamvt8116\x18\x01 \x01(\x03R\teamvt8116\x12\x1c\n" +
+	"\teamvt8117\x18\x02 \x01(\x03R\teamvt8117\x12\x1c\n" +
+	"\teamvt8118\x18\x03 \x01(\x03R\teamvt8118\x12\x1c\n" +
+	"\teamvt8119\x18\x04 \x01(\tR\teamvt8119\"d\n" +
+	"\bEAMV8109\x12\x1c\n" +
+	"\teamvt8120\x18\x01 \x01(\x03R\teamvt8120\x12\x1c\n" +
+	"\teamvt8121\x18\x02 \x01(\x03R\teamvt8121\x12\x1c\n" +
+	"\teamvt8122\x18\x03 \x01(\x03R\teamvt8122\"\x82\x01\n" +
+	"\bEAMV8110\x12\x1c\n" +
+	"\teamvt8123\x18\x01 \x01(\x03R\teamvt8123\x12\x1c\n" +
+	"\teamvt8124\x18\x02 \x01(\x03R\teamvt8124\x12\x1c\n" +
+	"\teamvt8125\x18\x03 \x01(\x03R\teamvt8125\x12\x1c\n" +
+	"\teamvt8126\x18\x04 \x01(\tR\teamvt8126BhZfgithub.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/epn/epn_wallet/entities;entitiesb\x06proto3"
 
 var (
 	file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescOnce sync.Once
@@ -150,19 +644,27 @@ func file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescG
 	return file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDescData
 }
 
-var file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
+var file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_msgTypes = make([]protoimpl.MessageInfo, 10)
 var file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_goTypes = []any{
 	(*EAMV8101)(nil),           // 0: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8101
 	(*EAMV8102)(nil),           // 1: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8102
-	(*structpb.ListValue)(nil), // 2: google.protobuf.ListValue
+	(*EAMV8103)(nil),           // 2: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8103
+	(*EAMV8104)(nil),           // 3: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8104
+	(*EAMV8105)(nil),           // 4: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8105
+	(*EAMV8106)(nil),           // 5: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8106
+	(*EAMV8107)(nil),           // 6: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8107
+	(*EAMV8108)(nil),           // 7: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8108
+	(*EAMV8109)(nil),           // 8: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8109
+	(*EAMV8110)(nil),           // 9: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8110
+	(*structpb.ListValue)(nil), // 10: google.protobuf.ListValue
 }
 var file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_depIdxs = []int32{
-	2, // 0: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8102.eamvt8104:type_name -> google.protobuf.ListValue
-	1, // [1:1] is the sub-list for method output_type
-	1, // [1:1] is the sub-list for method input_type
-	1, // [1:1] is the sub-list for extension type_name
-	1, // [1:1] is the sub-list for extension extendee
-	0, // [0:1] is the sub-list for field type_name
+	10, // 0: community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8102.eamvt8104:type_name -> google.protobuf.ListValue
+	1,  // [1:1] is the sub-list for method output_type
+	1,  // [1:1] is the sub-list for method input_type
+	1,  // [1:1] is the sub-list for extension type_name
+	1,  // [1:1] is the sub-list for extension extendee
+	0,  // [0:1] is the sub-list for field type_name
 }
 
 func init() { file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_init() }
@@ -176,7 +678,7 @@ func file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDesc), len(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities_proto_rawDesc)),
 			NumEnums:      0,
-			NumMessages:   2,
+			NumMessages:   10,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
