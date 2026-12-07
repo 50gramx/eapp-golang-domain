@@ -85,6 +85,7 @@ func (x *EAMV27001) GetGramx() string {
 type EAMV27002 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Items         *structpb.ListValue    `protobuf:"bytes,1,opt,name=items,proto3" json:"items,omitempty"`
+	Error         string                 `protobuf:"bytes,2,opt,name=error,proto3" json:"error,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -124,6 +125,13 @@ func (x *EAMV27002) GetItems() *structpb.ListValue {
 		return x.Items
 	}
 	return nil
+}
+
+func (x *EAMV27002) GetError() string {
+	if x != nil {
+		return x.Error
+	}
+	return ""
 }
 
 type EAMV27003 struct {
@@ -833,7 +841,8 @@ type EAMV27021 struct {
 	Children      *structpb.ListValue    `protobuf:"bytes,3,opt,name=children,proto3" json:"children,omitempty"`
 	Revision      string                 `protobuf:"bytes,4,opt,name=revision,proto3" json:"revision,omitempty"`
 	Cost          *structpb.Struct       `protobuf:"bytes,5,opt,name=cost,proto3" json:"cost,omitempty"`
-	Error         string                 `protobuf:"bytes,6,opt,name=error,proto3" json:"error,omitempty"`
+	MoveTo        *structpb.ListValue    `protobuf:"bytes,6,opt,name=move_to,json=moveTo,proto3" json:"move_to,omitempty"`
+	Error         string                 `protobuf:"bytes,7,opt,name=error,proto3" json:"error,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -899,6 +908,13 @@ func (x *EAMV27021) GetRevision() string {
 func (x *EAMV27021) GetCost() *structpb.Struct {
 	if x != nil {
 		return x.Cost
+	}
+	return nil
+}
+
+func (x *EAMV27021) GetMoveTo() *structpb.ListValue {
+	if x != nil {
+		return x.MoveTo
 	}
 	return nil
 }
@@ -1299,6 +1315,7 @@ type EAMV27028 struct {
 	Sprint        string                 `protobuf:"bytes,1,opt,name=sprint,proto3" json:"sprint,omitempty"`
 	Owners        *structpb.ListValue    `protobuf:"bytes,2,opt,name=owners,proto3" json:"owners,omitempty"`
 	Over          bool                   `protobuf:"varint,3,opt,name=over,proto3" json:"over,omitempty"`
+	Error         string                 `protobuf:"bytes,4,opt,name=error,proto3" json:"error,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -1354,11 +1371,20 @@ func (x *EAMV27028) GetOver() bool {
 	return false
 }
 
+func (x *EAMV27028) GetError() string {
+	if x != nil {
+		return x.Error
+	}
+	return ""
+}
+
 type EAMV27029 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Sprint        string                 `protobuf:"bytes,1,opt,name=sprint,proto3" json:"sprint,omitempty"`
 	Columns       *structpb.ListValue    `protobuf:"bytes,2,opt,name=columns,proto3" json:"columns,omitempty"`
-	TellUser      string                 `protobuf:"bytes,3,opt,name=tell_user,json=tellUser,proto3" json:"tell_user,omitempty"`
+	Rows          *structpb.ListValue    `protobuf:"bytes,3,opt,name=rows,proto3" json:"rows,omitempty"`
+	TellUser      string                 `protobuf:"bytes,4,opt,name=tell_user,json=tellUser,proto3" json:"tell_user,omitempty"`
+	Error         string                 `protobuf:"bytes,5,opt,name=error,proto3" json:"error,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -1407,9 +1433,23 @@ func (x *EAMV27029) GetColumns() *structpb.ListValue {
 	return nil
 }
 
+func (x *EAMV27029) GetRows() *structpb.ListValue {
+	if x != nil {
+		return x.Rows
+	}
+	return nil
+}
+
 func (x *EAMV27029) GetTellUser() string {
 	if x != nil {
 		return x.TellUser
+	}
+	return ""
+}
+
+func (x *EAMV27029) GetError() string {
+	if x != nil {
+		return x.Error
 	}
 	return ""
 }
@@ -1422,6 +1462,7 @@ type EAMV27030 struct {
 	Credited      string                 `protobuf:"bytes,4,opt,name=credited,proto3" json:"credited,omitempty"`
 	Paid          string                 `protobuf:"bytes,5,opt,name=paid,proto3" json:"paid,omitempty"`
 	Receipts      *structpb.ListValue    `protobuf:"bytes,6,opt,name=receipts,proto3" json:"receipts,omitempty"`
+	Error         string                 `protobuf:"bytes,7,opt,name=error,proto3" json:"error,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -1498,6 +1539,13 @@ func (x *EAMV27030) GetReceipts() *structpb.ListValue {
 	return nil
 }
 
+func (x *EAMV27030) GetError() string {
+	if x != nil {
+		return x.Error
+	}
+	return ""
+}
+
 type EAMV27031 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Who           string                 `protobuf:"bytes,1,opt,name=who,proto3" json:"who,omitempty"`
@@ -1558,9 +1606,10 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"\tEAMV27001\x12\x14\n" +
 	"\x05level\x18\x01 \x01(\tR\x05level\x12\x16\n" +
 	"\x06parent\x18\x02 \x01(\tR\x06parent\x12\x14\n" +
-	"\x05gramx\x18\x03 \x01(\tR\x05gramx\"=\n" +
+	"\x05gramx\x18\x03 \x01(\tR\x05gramx\"S\n" +
 	"\tEAMV27002\x120\n" +
-	"\x05items\x18\x01 \x01(\v2\x1a.google.protobuf.ListValueR\x05items\"\xf6\x01\n" +
+	"\x05items\x18\x01 \x01(\v2\x1a.google.protobuf.ListValueR\x05items\x12\x14\n" +
+	"\x05error\x18\x02 \x01(\tR\x05error\"\xf6\x01\n" +
 	"\tEAMV27003\x12\x14\n" +
 	"\x05level\x18\x01 \x01(\tR\x05level\x12\x14\n" +
 	"\x05title\x18\x02 \x01(\tR\x05title\x12\x16\n" +
@@ -1610,14 +1659,15 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"\x06status\x18\x02 \x01(\tR\x06status\x12\x14\n" +
 	"\x05error\x18\x03 \x01(\tR\x05error\"\x1b\n" +
 	"\tEAMV27020\x12\x0e\n" +
-	"\x02id\x18\x01 \x01(\tR\x02id\"\x85\x02\n" +
+	"\x02id\x18\x01 \x01(\tR\x02id\"\xba\x02\n" +
 	"\tEAMV27021\x12+\n" +
 	"\x04item\x18\x01 \x01(\v2\x17.google.protobuf.StructR\x04item\x124\n" +
 	"\aparents\x18\x02 \x01(\v2\x1a.google.protobuf.ListValueR\aparents\x126\n" +
 	"\bchildren\x18\x03 \x01(\v2\x1a.google.protobuf.ListValueR\bchildren\x12\x1a\n" +
 	"\brevision\x18\x04 \x01(\tR\brevision\x12+\n" +
-	"\x04cost\x18\x05 \x01(\v2\x17.google.protobuf.StructR\x04cost\x12\x14\n" +
-	"\x05error\x18\x06 \x01(\tR\x05error\"\xd0\x01\n" +
+	"\x04cost\x18\x05 \x01(\v2\x17.google.protobuf.StructR\x04cost\x123\n" +
+	"\amove_to\x18\x06 \x01(\v2\x1a.google.protobuf.ListValueR\x06moveTo\x12\x14\n" +
+	"\x05error\x18\a \x01(\tR\x05error\"\xd0\x01\n" +
 	"\tEAMV27022\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12#\n" +
 	"\rbase_revision\x18\x02 \x01(\tR\fbaseRevision\x12\x14\n" +
@@ -1647,22 +1697,26 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"owner_kind\x18\x02 \x01(\tR\townerKind\x12\x14\n" +
 	"\x05owner\x18\x03 \x01(\tR\x05owner\x12\x0e\n" +
 	"\x02by\x18\x04 \x01(\tR\x02by\x12\x10\n" +
-	"\x03why\x18\x05 \x01(\tR\x03why\"k\n" +
+	"\x03why\x18\x05 \x01(\tR\x03why\"\x81\x01\n" +
 	"\tEAMV27028\x12\x16\n" +
 	"\x06sprint\x18\x01 \x01(\tR\x06sprint\x122\n" +
 	"\x06owners\x18\x02 \x01(\v2\x1a.google.protobuf.ListValueR\x06owners\x12\x12\n" +
-	"\x04over\x18\x03 \x01(\bR\x04over\"v\n" +
+	"\x04over\x18\x03 \x01(\bR\x04over\x12\x14\n" +
+	"\x05error\x18\x04 \x01(\tR\x05error\"\xbc\x01\n" +
 	"\tEAMV27029\x12\x16\n" +
 	"\x06sprint\x18\x01 \x01(\tR\x06sprint\x124\n" +
-	"\acolumns\x18\x02 \x01(\v2\x1a.google.protobuf.ListValueR\acolumns\x12\x1b\n" +
-	"\ttell_user\x18\x03 \x01(\tR\btellUser\"\xb5\x01\n" +
+	"\acolumns\x18\x02 \x01(\v2\x1a.google.protobuf.ListValueR\acolumns\x12.\n" +
+	"\x04rows\x18\x03 \x01(\v2\x1a.google.protobuf.ListValueR\x04rows\x12\x1b\n" +
+	"\ttell_user\x18\x04 \x01(\tR\btellUser\x12\x14\n" +
+	"\x05error\x18\x05 \x01(\tR\x05error\"\xcb\x01\n" +
 	"\tEAMV27030\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x1a\n" +
 	"\bcurrency\x18\x02 \x01(\tR\bcurrency\x12\x14\n" +
 	"\x05total\x18\x03 \x01(\tR\x05total\x12\x1a\n" +
 	"\bcredited\x18\x04 \x01(\tR\bcredited\x12\x12\n" +
 	"\x04paid\x18\x05 \x01(\tR\x04paid\x126\n" +
-	"\breceipts\x18\x06 \x01(\v2\x1a.google.protobuf.ListValueR\breceipts\">\n" +
+	"\breceipts\x18\x06 \x01(\v2\x1a.google.protobuf.ListValueR\breceipts\x12\x14\n" +
+	"\x05error\x18\a \x01(\tR\x05error\">\n" +
 	"\tEAMV27031\x12\x10\n" +
 	"\x03who\x18\x01 \x01(\tR\x03who\x12\x1f\n" +
 	"\vwith_agents\x18\x02 \x01(\bR\n" +
@@ -1719,17 +1773,19 @@ var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_dep
 	24, // 6: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.parents:type_name -> google.protobuf.ListValue
 	24, // 7: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.children:type_name -> google.protobuf.ListValue
 	25, // 8: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.cost:type_name -> google.protobuf.Struct
-	24, // 9: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27022.acceptance:type_name -> google.protobuf.ListValue
-	24, // 10: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27025.proposals:type_name -> google.protobuf.ListValue
-	24, // 11: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27026.proposals:type_name -> google.protobuf.ListValue
-	24, // 12: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27028.owners:type_name -> google.protobuf.ListValue
-	24, // 13: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.columns:type_name -> google.protobuf.ListValue
-	24, // 14: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27030.receipts:type_name -> google.protobuf.ListValue
-	15, // [15:15] is the sub-list for method output_type
-	15, // [15:15] is the sub-list for method input_type
-	15, // [15:15] is the sub-list for extension type_name
-	15, // [15:15] is the sub-list for extension extendee
-	0,  // [0:15] is the sub-list for field type_name
+	24, // 9: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.move_to:type_name -> google.protobuf.ListValue
+	24, // 10: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27022.acceptance:type_name -> google.protobuf.ListValue
+	24, // 11: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27025.proposals:type_name -> google.protobuf.ListValue
+	24, // 12: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27026.proposals:type_name -> google.protobuf.ListValue
+	24, // 13: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27028.owners:type_name -> google.protobuf.ListValue
+	24, // 14: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.columns:type_name -> google.protobuf.ListValue
+	24, // 15: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.rows:type_name -> google.protobuf.ListValue
+	24, // 16: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27030.receipts:type_name -> google.protobuf.ListValue
+	17, // [17:17] is the sub-list for method output_type
+	17, // [17:17] is the sub-list for method input_type
+	17, // [17:17] is the sub-list for extension type_name
+	17, // [17:17] is the sub-list for extension extendee
+	0,  // [0:17] is the sub-list for field type_name
 }
 
 func init() { file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_init() }
