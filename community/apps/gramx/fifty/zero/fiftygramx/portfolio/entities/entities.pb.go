@@ -2602,6 +2602,682 @@ func (x *EAMV27045) GetEamvt27142() bool {
 	return false
 }
 
+type EAMV27047 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27146    string                 `protobuf:"bytes,1,opt,name=eamvt27146,proto3" json:"eamvt27146,omitempty"`
+	Eamvt27147    string                 `protobuf:"bytes,2,opt,name=eamvt27147,proto3" json:"eamvt27147,omitempty"`
+	Eamvt27148    string                 `protobuf:"bytes,3,opt,name=eamvt27148,proto3" json:"eamvt27148,omitempty"`
+	Eamvt27149    string                 `protobuf:"bytes,4,opt,name=eamvt27149,proto3" json:"eamvt27149,omitempty"`
+	Eamvt27150    string                 `protobuf:"bytes,5,opt,name=eamvt27150,proto3" json:"eamvt27150,omitempty"`
+	Eamvt27151    string                 `protobuf:"bytes,6,opt,name=eamvt27151,proto3" json:"eamvt27151,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27047) Reset() {
+	*x = EAMV27047{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[39]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27047) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27047) ProtoMessage() {}
+
+func (x *EAMV27047) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[39]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27047.ProtoReflect.Descriptor instead.
+func (*EAMV27047) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{39}
+}
+
+func (x *EAMV27047) GetEamvt27146() string {
+	if x != nil {
+		return x.Eamvt27146
+	}
+	return ""
+}
+
+func (x *EAMV27047) GetEamvt27147() string {
+	if x != nil {
+		return x.Eamvt27147
+	}
+	return ""
+}
+
+func (x *EAMV27047) GetEamvt27148() string {
+	if x != nil {
+		return x.Eamvt27148
+	}
+	return ""
+}
+
+func (x *EAMV27047) GetEamvt27149() string {
+	if x != nil {
+		return x.Eamvt27149
+	}
+	return ""
+}
+
+func (x *EAMV27047) GetEamvt27150() string {
+	if x != nil {
+		return x.Eamvt27150
+	}
+	return ""
+}
+
+func (x *EAMV27047) GetEamvt27151() string {
+	if x != nil {
+		return x.Eamvt27151
+	}
+	return ""
+}
+
+type EAMV27049 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27156    *structpb.Struct       `protobuf:"bytes,1,opt,name=eamvt27156,proto3" json:"eamvt27156,omitempty"`
+	Eamvt27157    *structpb.ListValue    `protobuf:"bytes,2,opt,name=eamvt27157,proto3" json:"eamvt27157,omitempty"`
+	Eamvt27158    *structpb.Struct       `protobuf:"bytes,3,opt,name=eamvt27158,proto3" json:"eamvt27158,omitempty"`
+	Eamvt27159    string                 `protobuf:"bytes,4,opt,name=eamvt27159,proto3" json:"eamvt27159,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27049) Reset() {
+	*x = EAMV27049{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[40]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27049) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27049) ProtoMessage() {}
+
+func (x *EAMV27049) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[40]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27049.ProtoReflect.Descriptor instead.
+func (*EAMV27049) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{40}
+}
+
+func (x *EAMV27049) GetEamvt27156() *structpb.Struct {
+	if x != nil {
+		return x.Eamvt27156
+	}
+	return nil
+}
+
+func (x *EAMV27049) GetEamvt27157() *structpb.ListValue {
+	if x != nil {
+		return x.Eamvt27157
+	}
+	return nil
+}
+
+func (x *EAMV27049) GetEamvt27158() *structpb.Struct {
+	if x != nil {
+		return x.Eamvt27158
+	}
+	return nil
+}
+
+func (x *EAMV27049) GetEamvt27159() string {
+	if x != nil {
+		return x.Eamvt27159
+	}
+	return ""
+}
+
+type EAMV27048 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27152    string                 `protobuf:"bytes,1,opt,name=eamvt27152,proto3" json:"eamvt27152,omitempty"`
+	Eamvt27153    string                 `protobuf:"bytes,2,opt,name=eamvt27153,proto3" json:"eamvt27153,omitempty"`
+	Eamvt27154    string                 `protobuf:"bytes,3,opt,name=eamvt27154,proto3" json:"eamvt27154,omitempty"`
+	Eamvt27155    string                 `protobuf:"bytes,4,opt,name=eamvt27155,proto3" json:"eamvt27155,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27048) Reset() {
+	*x = EAMV27048{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[41]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27048) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27048) ProtoMessage() {}
+
+func (x *EAMV27048) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[41]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27048.ProtoReflect.Descriptor instead.
+func (*EAMV27048) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{41}
+}
+
+func (x *EAMV27048) GetEamvt27152() string {
+	if x != nil {
+		return x.Eamvt27152
+	}
+	return ""
+}
+
+func (x *EAMV27048) GetEamvt27153() string {
+	if x != nil {
+		return x.Eamvt27153
+	}
+	return ""
+}
+
+func (x *EAMV27048) GetEamvt27154() string {
+	if x != nil {
+		return x.Eamvt27154
+	}
+	return ""
+}
+
+func (x *EAMV27048) GetEamvt27155() string {
+	if x != nil {
+		return x.Eamvt27155
+	}
+	return ""
+}
+
+type EAMV27050 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27160    string                 `protobuf:"bytes,1,opt,name=eamvt27160,proto3" json:"eamvt27160,omitempty"`
+	Eamvt27161    string                 `protobuf:"bytes,2,opt,name=eamvt27161,proto3" json:"eamvt27161,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27050) Reset() {
+	*x = EAMV27050{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[42]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27050) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27050) ProtoMessage() {}
+
+func (x *EAMV27050) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[42]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27050.ProtoReflect.Descriptor instead.
+func (*EAMV27050) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{42}
+}
+
+func (x *EAMV27050) GetEamvt27160() string {
+	if x != nil {
+		return x.Eamvt27160
+	}
+	return ""
+}
+
+func (x *EAMV27050) GetEamvt27161() string {
+	if x != nil {
+		return x.Eamvt27161
+	}
+	return ""
+}
+
+type EAMV27051 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27162    *structpb.ListValue    `protobuf:"bytes,1,opt,name=eamvt27162,proto3" json:"eamvt27162,omitempty"`
+	Eamvt27163    *structpb.Struct       `protobuf:"bytes,2,opt,name=eamvt27163,proto3" json:"eamvt27163,omitempty"`
+	Eamvt27164    string                 `protobuf:"bytes,3,opt,name=eamvt27164,proto3" json:"eamvt27164,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27051) Reset() {
+	*x = EAMV27051{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[43]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27051) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27051) ProtoMessage() {}
+
+func (x *EAMV27051) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[43]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27051.ProtoReflect.Descriptor instead.
+func (*EAMV27051) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{43}
+}
+
+func (x *EAMV27051) GetEamvt27162() *structpb.ListValue {
+	if x != nil {
+		return x.Eamvt27162
+	}
+	return nil
+}
+
+func (x *EAMV27051) GetEamvt27163() *structpb.Struct {
+	if x != nil {
+		return x.Eamvt27163
+	}
+	return nil
+}
+
+func (x *EAMV27051) GetEamvt27164() string {
+	if x != nil {
+		return x.Eamvt27164
+	}
+	return ""
+}
+
+type EAMV27052 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27165    string                 `protobuf:"bytes,1,opt,name=eamvt27165,proto3" json:"eamvt27165,omitempty"`
+	Eamvt27166    string                 `protobuf:"bytes,2,opt,name=eamvt27166,proto3" json:"eamvt27166,omitempty"`
+	Eamvt27167    string                 `protobuf:"bytes,3,opt,name=eamvt27167,proto3" json:"eamvt27167,omitempty"`
+	Eamvt27168    string                 `protobuf:"bytes,4,opt,name=eamvt27168,proto3" json:"eamvt27168,omitempty"`
+	Eamvt27169    string                 `protobuf:"bytes,5,opt,name=eamvt27169,proto3" json:"eamvt27169,omitempty"`
+	Eamvt27170    string                 `protobuf:"bytes,6,opt,name=eamvt27170,proto3" json:"eamvt27170,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27052) Reset() {
+	*x = EAMV27052{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[44]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27052) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27052) ProtoMessage() {}
+
+func (x *EAMV27052) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[44]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27052.ProtoReflect.Descriptor instead.
+func (*EAMV27052) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{44}
+}
+
+func (x *EAMV27052) GetEamvt27165() string {
+	if x != nil {
+		return x.Eamvt27165
+	}
+	return ""
+}
+
+func (x *EAMV27052) GetEamvt27166() string {
+	if x != nil {
+		return x.Eamvt27166
+	}
+	return ""
+}
+
+func (x *EAMV27052) GetEamvt27167() string {
+	if x != nil {
+		return x.Eamvt27167
+	}
+	return ""
+}
+
+func (x *EAMV27052) GetEamvt27168() string {
+	if x != nil {
+		return x.Eamvt27168
+	}
+	return ""
+}
+
+func (x *EAMV27052) GetEamvt27169() string {
+	if x != nil {
+		return x.Eamvt27169
+	}
+	return ""
+}
+
+func (x *EAMV27052) GetEamvt27170() string {
+	if x != nil {
+		return x.Eamvt27170
+	}
+	return ""
+}
+
+type EAMV27055 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27175    *structpb.Struct       `protobuf:"bytes,1,opt,name=eamvt27175,proto3" json:"eamvt27175,omitempty"`
+	Eamvt27176    *structpb.ListValue    `protobuf:"bytes,2,opt,name=eamvt27176,proto3" json:"eamvt27176,omitempty"`
+	Eamvt27177    string                 `protobuf:"bytes,3,opt,name=eamvt27177,proto3" json:"eamvt27177,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27055) Reset() {
+	*x = EAMV27055{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[45]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27055) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27055) ProtoMessage() {}
+
+func (x *EAMV27055) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[45]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27055.ProtoReflect.Descriptor instead.
+func (*EAMV27055) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{45}
+}
+
+func (x *EAMV27055) GetEamvt27175() *structpb.Struct {
+	if x != nil {
+		return x.Eamvt27175
+	}
+	return nil
+}
+
+func (x *EAMV27055) GetEamvt27176() *structpb.ListValue {
+	if x != nil {
+		return x.Eamvt27176
+	}
+	return nil
+}
+
+func (x *EAMV27055) GetEamvt27177() string {
+	if x != nil {
+		return x.Eamvt27177
+	}
+	return ""
+}
+
+type EAMV27053 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27171    string                 `protobuf:"bytes,1,opt,name=eamvt27171,proto3" json:"eamvt27171,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27053) Reset() {
+	*x = EAMV27053{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[46]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27053) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27053) ProtoMessage() {}
+
+func (x *EAMV27053) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[46]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27053.ProtoReflect.Descriptor instead.
+func (*EAMV27053) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{46}
+}
+
+func (x *EAMV27053) GetEamvt27171() string {
+	if x != nil {
+		return x.Eamvt27171
+	}
+	return ""
+}
+
+type EAMV27054 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27172    string                 `protobuf:"bytes,1,opt,name=eamvt27172,proto3" json:"eamvt27172,omitempty"`
+	Eamvt27173    string                 `protobuf:"bytes,2,opt,name=eamvt27173,proto3" json:"eamvt27173,omitempty"`
+	Eamvt27174    string                 `protobuf:"bytes,3,opt,name=eamvt27174,proto3" json:"eamvt27174,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27054) Reset() {
+	*x = EAMV27054{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[47]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27054) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27054) ProtoMessage() {}
+
+func (x *EAMV27054) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[47]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27054.ProtoReflect.Descriptor instead.
+func (*EAMV27054) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{47}
+}
+
+func (x *EAMV27054) GetEamvt27172() string {
+	if x != nil {
+		return x.Eamvt27172
+	}
+	return ""
+}
+
+func (x *EAMV27054) GetEamvt27173() string {
+	if x != nil {
+		return x.Eamvt27173
+	}
+	return ""
+}
+
+func (x *EAMV27054) GetEamvt27174() string {
+	if x != nil {
+		return x.Eamvt27174
+	}
+	return ""
+}
+
+type EAMV27056 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27178    string                 `protobuf:"bytes,1,opt,name=eamvt27178,proto3" json:"eamvt27178,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27056) Reset() {
+	*x = EAMV27056{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[48]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27056) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27056) ProtoMessage() {}
+
+func (x *EAMV27056) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[48]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27056.ProtoReflect.Descriptor instead.
+func (*EAMV27056) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{48}
+}
+
+func (x *EAMV27056) GetEamvt27178() string {
+	if x != nil {
+		return x.Eamvt27178
+	}
+	return ""
+}
+
+type EAMV27057 struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	Eamvt27179    *structpb.ListValue    `protobuf:"bytes,1,opt,name=eamvt27179,proto3" json:"eamvt27179,omitempty"`
+	Eamvt27180    string                 `protobuf:"bytes,2,opt,name=eamvt27180,proto3" json:"eamvt27180,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *EAMV27057) Reset() {
+	*x = EAMV27057{}
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[49]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *EAMV27057) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*EAMV27057) ProtoMessage() {}
+
+func (x *EAMV27057) ProtoReflect() protoreflect.Message {
+	mi := &file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes[49]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use EAMV27057.ProtoReflect.Descriptor instead.
+func (*EAMV27057) Descriptor() ([]byte, []int) {
+	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{49}
+}
+
+func (x *EAMV27057) GetEamvt27179() *structpb.ListValue {
+	if x != nil {
+		return x.Eamvt27179
+	}
+	return nil
+}
+
+func (x *EAMV27057) GetEamvt27180() string {
+	if x != nil {
+		return x.Eamvt27180
+	}
+	return ""
+}
+
 var File_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto protoreflect.FileDescriptor
 
 const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDesc = "" +
@@ -3088,7 +3764,123 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt27141\x12\x1e\n" +
 	"\n" +
 	"eamvt27142\x18\x04 \x01(\bR\n" +
-	"eamvt27142BnZlgithub.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities;entitiesb\x06proto3"
+	"eamvt27142\"\xcb\x01\n" +
+	"\tEAMV27047\x12\x1e\n" +
+	"\n" +
+	"eamvt27146\x18\x01 \x01(\tR\n" +
+	"eamvt27146\x12\x1e\n" +
+	"\n" +
+	"eamvt27147\x18\x02 \x01(\tR\n" +
+	"eamvt27147\x12\x1e\n" +
+	"\n" +
+	"eamvt27148\x18\x03 \x01(\tR\n" +
+	"eamvt27148\x12\x1e\n" +
+	"\n" +
+	"eamvt27149\x18\x04 \x01(\tR\n" +
+	"eamvt27149\x12\x1e\n" +
+	"\n" +
+	"eamvt27150\x18\x05 \x01(\tR\n" +
+	"eamvt27150\x12\x1e\n" +
+	"\n" +
+	"eamvt27151\x18\x06 \x01(\tR\n" +
+	"eamvt27151\"\xd9\x01\n" +
+	"\tEAMV27049\x127\n" +
+	"\n" +
+	"eamvt27156\x18\x01 \x01(\v2\x17.google.protobuf.StructR\n" +
+	"eamvt27156\x12:\n" +
+	"\n" +
+	"eamvt27157\x18\x02 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt27157\x127\n" +
+	"\n" +
+	"eamvt27158\x18\x03 \x01(\v2\x17.google.protobuf.StructR\n" +
+	"eamvt27158\x12\x1e\n" +
+	"\n" +
+	"eamvt27159\x18\x04 \x01(\tR\n" +
+	"eamvt27159\"\x8b\x01\n" +
+	"\tEAMV27048\x12\x1e\n" +
+	"\n" +
+	"eamvt27152\x18\x01 \x01(\tR\n" +
+	"eamvt27152\x12\x1e\n" +
+	"\n" +
+	"eamvt27153\x18\x02 \x01(\tR\n" +
+	"eamvt27153\x12\x1e\n" +
+	"\n" +
+	"eamvt27154\x18\x03 \x01(\tR\n" +
+	"eamvt27154\x12\x1e\n" +
+	"\n" +
+	"eamvt27155\x18\x04 \x01(\tR\n" +
+	"eamvt27155\"K\n" +
+	"\tEAMV27050\x12\x1e\n" +
+	"\n" +
+	"eamvt27160\x18\x01 \x01(\tR\n" +
+	"eamvt27160\x12\x1e\n" +
+	"\n" +
+	"eamvt27161\x18\x02 \x01(\tR\n" +
+	"eamvt27161\"\xa0\x01\n" +
+	"\tEAMV27051\x12:\n" +
+	"\n" +
+	"eamvt27162\x18\x01 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt27162\x127\n" +
+	"\n" +
+	"eamvt27163\x18\x02 \x01(\v2\x17.google.protobuf.StructR\n" +
+	"eamvt27163\x12\x1e\n" +
+	"\n" +
+	"eamvt27164\x18\x03 \x01(\tR\n" +
+	"eamvt27164\"\xcb\x01\n" +
+	"\tEAMV27052\x12\x1e\n" +
+	"\n" +
+	"eamvt27165\x18\x01 \x01(\tR\n" +
+	"eamvt27165\x12\x1e\n" +
+	"\n" +
+	"eamvt27166\x18\x02 \x01(\tR\n" +
+	"eamvt27166\x12\x1e\n" +
+	"\n" +
+	"eamvt27167\x18\x03 \x01(\tR\n" +
+	"eamvt27167\x12\x1e\n" +
+	"\n" +
+	"eamvt27168\x18\x04 \x01(\tR\n" +
+	"eamvt27168\x12\x1e\n" +
+	"\n" +
+	"eamvt27169\x18\x05 \x01(\tR\n" +
+	"eamvt27169\x12\x1e\n" +
+	"\n" +
+	"eamvt27170\x18\x06 \x01(\tR\n" +
+	"eamvt27170\"\xa0\x01\n" +
+	"\tEAMV27055\x127\n" +
+	"\n" +
+	"eamvt27175\x18\x01 \x01(\v2\x17.google.protobuf.StructR\n" +
+	"eamvt27175\x12:\n" +
+	"\n" +
+	"eamvt27176\x18\x02 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt27176\x12\x1e\n" +
+	"\n" +
+	"eamvt27177\x18\x03 \x01(\tR\n" +
+	"eamvt27177\"+\n" +
+	"\tEAMV27053\x12\x1e\n" +
+	"\n" +
+	"eamvt27171\x18\x01 \x01(\tR\n" +
+	"eamvt27171\"k\n" +
+	"\tEAMV27054\x12\x1e\n" +
+	"\n" +
+	"eamvt27172\x18\x01 \x01(\tR\n" +
+	"eamvt27172\x12\x1e\n" +
+	"\n" +
+	"eamvt27173\x18\x02 \x01(\tR\n" +
+	"eamvt27173\x12\x1e\n" +
+	"\n" +
+	"eamvt27174\x18\x03 \x01(\tR\n" +
+	"eamvt27174\"+\n" +
+	"\tEAMV27056\x12\x1e\n" +
+	"\n" +
+	"eamvt27178\x18\x01 \x01(\tR\n" +
+	"eamvt27178\"g\n" +
+	"\tEAMV27057\x12:\n" +
+	"\n" +
+	"eamvt27179\x18\x01 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt27179\x12\x1e\n" +
+	"\n" +
+	"eamvt27180\x18\x02 \x01(\tR\n" +
+	"eamvt27180BnZlgithub.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities;entitiesb\x06proto3"
 
 var (
 	file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescOnce sync.Once
@@ -3102,7 +3894,7 @@ func file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_ra
 	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescData
 }
 
-var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes = make([]protoimpl.MessageInfo, 39)
+var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_msgTypes = make([]protoimpl.MessageInfo, 50)
 var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_goTypes = []any{
 	(*EAMV27001)(nil),          // 0: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27001
 	(*EAMV27002)(nil),          // 1: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27002
@@ -3143,41 +3935,60 @@ var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_goT
 	(*EAMV27043)(nil),          // 36: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27043
 	(*EAMV27044)(nil),          // 37: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27044
 	(*EAMV27045)(nil),          // 38: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27045
-	(*structpb.ListValue)(nil), // 39: google.protobuf.ListValue
-	(*structpb.Struct)(nil),    // 40: google.protobuf.Struct
+	(*EAMV27047)(nil),          // 39: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27047
+	(*EAMV27049)(nil),          // 40: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049
+	(*EAMV27048)(nil),          // 41: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27048
+	(*EAMV27050)(nil),          // 42: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27050
+	(*EAMV27051)(nil),          // 43: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27051
+	(*EAMV27052)(nil),          // 44: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27052
+	(*EAMV27055)(nil),          // 45: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27055
+	(*EAMV27053)(nil),          // 46: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27053
+	(*EAMV27054)(nil),          // 47: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27054
+	(*EAMV27056)(nil),          // 48: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27056
+	(*EAMV27057)(nil),          // 49: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27057
+	(*structpb.ListValue)(nil), // 50: google.protobuf.ListValue
+	(*structpb.Struct)(nil),    // 51: google.protobuf.Struct
 }
 var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_depIdxs = []int32{
-	39, // 0: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27002.eamvt27004:type_name -> google.protobuf.ListValue
-	40, // 1: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27006.eamvt27023:type_name -> google.protobuf.Struct
-	39, // 2: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27033:type_name -> google.protobuf.ListValue
-	39, // 3: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27034:type_name -> google.protobuf.ListValue
-	39, // 4: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27035:type_name -> google.protobuf.ListValue
-	40, // 5: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27044:type_name -> google.protobuf.Struct
-	39, // 6: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27045:type_name -> google.protobuf.ListValue
-	39, // 7: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27046:type_name -> google.protobuf.ListValue
-	40, // 8: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27048:type_name -> google.protobuf.Struct
-	39, // 9: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27049:type_name -> google.protobuf.ListValue
-	39, // 10: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27022.eamvt27056:type_name -> google.protobuf.ListValue
-	39, // 11: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27025.eamvt27064:type_name -> google.protobuf.ListValue
-	39, // 12: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27026.eamvt27065:type_name -> google.protobuf.ListValue
-	39, // 13: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27028.eamvt27073:type_name -> google.protobuf.ListValue
-	39, // 14: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.eamvt27077:type_name -> google.protobuf.ListValue
-	39, // 15: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.eamvt27078:type_name -> google.protobuf.ListValue
-	39, // 16: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27030.eamvt27086:type_name -> google.protobuf.ListValue
-	39, // 17: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033.eamvt27091:type_name -> google.protobuf.ListValue
-	39, // 18: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033.eamvt27146:type_name -> google.protobuf.ListValue
-	40, // 19: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036.eamvt27101:type_name -> google.protobuf.Struct
-	40, // 20: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036.eamvt27102:type_name -> google.protobuf.Struct
-	40, // 21: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27039.eamvt27118:type_name -> google.protobuf.Struct
-	39, // 22: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27038.eamvt27112:type_name -> google.protobuf.ListValue
-	39, // 23: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27042.eamvt27122:type_name -> google.protobuf.ListValue
-	40, // 24: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046.eamvt27143:type_name -> google.protobuf.Struct
-	39, // 25: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046.eamvt27144:type_name -> google.protobuf.ListValue
-	26, // [26:26] is the sub-list for method output_type
-	26, // [26:26] is the sub-list for method input_type
-	26, // [26:26] is the sub-list for extension type_name
-	26, // [26:26] is the sub-list for extension extendee
-	0,  // [0:26] is the sub-list for field type_name
+	50, // 0: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27002.eamvt27004:type_name -> google.protobuf.ListValue
+	51, // 1: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27006.eamvt27023:type_name -> google.protobuf.Struct
+	50, // 2: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27033:type_name -> google.protobuf.ListValue
+	50, // 3: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27034:type_name -> google.protobuf.ListValue
+	50, // 4: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27035:type_name -> google.protobuf.ListValue
+	51, // 5: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27044:type_name -> google.protobuf.Struct
+	50, // 6: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27045:type_name -> google.protobuf.ListValue
+	50, // 7: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27046:type_name -> google.protobuf.ListValue
+	51, // 8: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27048:type_name -> google.protobuf.Struct
+	50, // 9: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27049:type_name -> google.protobuf.ListValue
+	50, // 10: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27022.eamvt27056:type_name -> google.protobuf.ListValue
+	50, // 11: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27025.eamvt27064:type_name -> google.protobuf.ListValue
+	50, // 12: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27026.eamvt27065:type_name -> google.protobuf.ListValue
+	50, // 13: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27028.eamvt27073:type_name -> google.protobuf.ListValue
+	50, // 14: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.eamvt27077:type_name -> google.protobuf.ListValue
+	50, // 15: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.eamvt27078:type_name -> google.protobuf.ListValue
+	50, // 16: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27030.eamvt27086:type_name -> google.protobuf.ListValue
+	50, // 17: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033.eamvt27091:type_name -> google.protobuf.ListValue
+	50, // 18: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033.eamvt27146:type_name -> google.protobuf.ListValue
+	51, // 19: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036.eamvt27101:type_name -> google.protobuf.Struct
+	51, // 20: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036.eamvt27102:type_name -> google.protobuf.Struct
+	51, // 21: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27039.eamvt27118:type_name -> google.protobuf.Struct
+	50, // 22: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27038.eamvt27112:type_name -> google.protobuf.ListValue
+	50, // 23: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27042.eamvt27122:type_name -> google.protobuf.ListValue
+	51, // 24: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046.eamvt27143:type_name -> google.protobuf.Struct
+	50, // 25: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046.eamvt27144:type_name -> google.protobuf.ListValue
+	51, // 26: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049.eamvt27156:type_name -> google.protobuf.Struct
+	50, // 27: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049.eamvt27157:type_name -> google.protobuf.ListValue
+	51, // 28: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049.eamvt27158:type_name -> google.protobuf.Struct
+	50, // 29: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27051.eamvt27162:type_name -> google.protobuf.ListValue
+	51, // 30: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27051.eamvt27163:type_name -> google.protobuf.Struct
+	51, // 31: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27055.eamvt27175:type_name -> google.protobuf.Struct
+	50, // 32: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27055.eamvt27176:type_name -> google.protobuf.ListValue
+	50, // 33: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27057.eamvt27179:type_name -> google.protobuf.ListValue
+	34, // [34:34] is the sub-list for method output_type
+	34, // [34:34] is the sub-list for method input_type
+	34, // [34:34] is the sub-list for extension type_name
+	34, // [34:34] is the sub-list for extension extendee
+	0,  // [0:34] is the sub-list for field type_name
 }
 
 func init() { file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_init() }
@@ -3191,7 +4002,7 @@ func file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_in
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDesc), len(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDesc)),
 			NumEnums:      0,
-			NumMessages:   39,
+			NumMessages:   50,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
