@@ -24,6 +24,7 @@ const (
 	EAMV27046DiscoverService_EAMC27027_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046DiscoverService/EAMC27027"
 	EAMV27046DiscoverService_EAMC27028_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046DiscoverService/EAMC27028"
 	EAMV27046DiscoverService_EAMC27029_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046DiscoverService/EAMC27029"
+	EAMV27046DiscoverService_EAMC27170_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046DiscoverService/EAMC27170"
 )
 
 // EAMV27046DiscoverServiceClient is the client API for EAMV27046DiscoverService service.
@@ -34,6 +35,7 @@ type EAMV27046DiscoverServiceClient interface {
 	EAMC27027(ctx context.Context, in *entities.EAMV27043, opts ...grpc.CallOption) (*entities.EAMV27046, error)
 	EAMC27028(ctx context.Context, in *entities.EAMV27044, opts ...grpc.CallOption) (*entities.EAMV27046, error)
 	EAMC27029(ctx context.Context, in *entities.EAMV27045, opts ...grpc.CallOption) (*entities.EAMV27046, error)
+	EAMC27170(ctx context.Context, in *entities.EAMV27044, opts ...grpc.CallOption) (*entities.EAMV27046, error)
 }
 
 type eAMV27046DiscoverServiceClient struct {
@@ -84,6 +86,16 @@ func (c *eAMV27046DiscoverServiceClient) EAMC27029(ctx context.Context, in *enti
 	return out, nil
 }
 
+func (c *eAMV27046DiscoverServiceClient) EAMC27170(ctx context.Context, in *entities.EAMV27044, opts ...grpc.CallOption) (*entities.EAMV27046, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(entities.EAMV27046)
+	err := c.cc.Invoke(ctx, EAMV27046DiscoverService_EAMC27170_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // EAMV27046DiscoverServiceServer is the server API for EAMV27046DiscoverService service.
 // All implementations must embed UnimplementedEAMV27046DiscoverServiceServer
 // for forward compatibility.
@@ -92,6 +104,7 @@ type EAMV27046DiscoverServiceServer interface {
 	EAMC27027(context.Context, *entities.EAMV27043) (*entities.EAMV27046, error)
 	EAMC27028(context.Context, *entities.EAMV27044) (*entities.EAMV27046, error)
 	EAMC27029(context.Context, *entities.EAMV27045) (*entities.EAMV27046, error)
+	EAMC27170(context.Context, *entities.EAMV27044) (*entities.EAMV27046, error)
 	mustEmbedUnimplementedEAMV27046DiscoverServiceServer()
 }
 
@@ -113,6 +126,9 @@ func (UnimplementedEAMV27046DiscoverServiceServer) EAMC27028(context.Context, *e
 }
 func (UnimplementedEAMV27046DiscoverServiceServer) EAMC27029(context.Context, *entities.EAMV27045) (*entities.EAMV27046, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method EAMC27029 not implemented")
+}
+func (UnimplementedEAMV27046DiscoverServiceServer) EAMC27170(context.Context, *entities.EAMV27044) (*entities.EAMV27046, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method EAMC27170 not implemented")
 }
 func (UnimplementedEAMV27046DiscoverServiceServer) mustEmbedUnimplementedEAMV27046DiscoverServiceServer() {
 }
@@ -208,6 +224,24 @@ func _EAMV27046DiscoverService_EAMC27029_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _EAMV27046DiscoverService_EAMC27170_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(entities.EAMV27044)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(EAMV27046DiscoverServiceServer).EAMC27170(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: EAMV27046DiscoverService_EAMC27170_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(EAMV27046DiscoverServiceServer).EAMC27170(ctx, req.(*entities.EAMV27044))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // EAMV27046DiscoverService_ServiceDesc is the grpc.ServiceDesc for EAMV27046DiscoverService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -230,6 +264,10 @@ var EAMV27046DiscoverService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "EAMC27029",
 			Handler:    _EAMV27046DiscoverService_EAMC27029_Handler,
+		},
+		{
+			MethodName: "EAMC27170",
+			Handler:    _EAMV27046DiscoverService_EAMC27170_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -504,6 +504,7 @@ type EAMV31010 struct {
 	Eamvt31021    string                 `protobuf:"bytes,2,opt,name=eamvt31021,proto3" json:"eamvt31021,omitempty"`
 	Eamvt31022    string                 `protobuf:"bytes,3,opt,name=eamvt31022,proto3" json:"eamvt31022,omitempty"`
 	Eamvt31023    string                 `protobuf:"bytes,4,opt,name=eamvt31023,proto3" json:"eamvt31023,omitempty"`
+	Eamvt31059    string                 `protobuf:"bytes,5,opt,name=eamvt31059,proto3" json:"eamvt31059,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -566,11 +567,19 @@ func (x *EAMV31010) GetEamvt31023() string {
 	return ""
 }
 
+func (x *EAMV31010) GetEamvt31059() string {
+	if x != nil {
+		return x.Eamvt31059
+	}
+	return ""
+}
+
 type EAMV31011 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Eamvt31024    string                 `protobuf:"bytes,1,opt,name=eamvt31024,proto3" json:"eamvt31024,omitempty"`
 	Eamvt31025    string                 `protobuf:"bytes,2,opt,name=eamvt31025,proto3" json:"eamvt31025,omitempty"`
 	Eamvt31026    string                 `protobuf:"bytes,3,opt,name=eamvt31026,proto3" json:"eamvt31026,omitempty"`
+	Eamvt31060    string                 `protobuf:"bytes,4,opt,name=eamvt31060,proto3" json:"eamvt31060,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -622,6 +631,13 @@ func (x *EAMV31011) GetEamvt31025() string {
 func (x *EAMV31011) GetEamvt31026() string {
 	if x != nil {
 		return x.Eamvt31026
+	}
+	return ""
+}
+
+func (x *EAMV31011) GetEamvt31060() string {
+	if x != nil {
+		return x.Eamvt31060
 	}
 	return ""
 }
@@ -1428,7 +1444,7 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_identity_entities_proto_ra
 	"\tEAMV31009\x12\x1e\n" +
 	"\n" +
 	"eamvt31019\x18\x01 \x01(\tR\n" +
-	"eamvt31019\"\x8b\x01\n" +
+	"eamvt31019\"\xab\x01\n" +
 	"\tEAMV31010\x12\x1e\n" +
 	"\n" +
 	"eamvt31020\x18\x01 \x01(\tR\n" +
@@ -1441,7 +1457,10 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_identity_entities_proto_ra
 	"eamvt31022\x12\x1e\n" +
 	"\n" +
 	"eamvt31023\x18\x04 \x01(\tR\n" +
-	"eamvt31023\"k\n" +
+	"eamvt31023\x12\x1e\n" +
+	"\n" +
+	"eamvt31059\x18\x05 \x01(\tR\n" +
+	"eamvt31059\"\x8b\x01\n" +
 	"\tEAMV31011\x12\x1e\n" +
 	"\n" +
 	"eamvt31024\x18\x01 \x01(\tR\n" +
@@ -1451,7 +1470,10 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_identity_entities_proto_ra
 	"eamvt31025\x12\x1e\n" +
 	"\n" +
 	"eamvt31026\x18\x03 \x01(\tR\n" +
-	"eamvt31026\"K\n" +
+	"eamvt31026\x12\x1e\n" +
+	"\n" +
+	"eamvt31060\x18\x04 \x01(\tR\n" +
+	"eamvt31060\"K\n" +
 	"\tEAMV31012\x12\x1e\n" +
 	"\n" +
 	"eamvt31027\x18\x01 \x01(\tR\n" +
