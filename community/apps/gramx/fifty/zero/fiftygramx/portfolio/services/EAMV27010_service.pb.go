@@ -25,23 +25,19 @@ var File_community_apps_gramx_fifty_zero_fiftygramx_portfolio_EAMV27010_service_
 
 const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_EAMV27010_service_proto_rawDesc = "" +
 	"\n" +
-	"Lcommunity/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27010_service.proto\x124community.apps.gramx.fifty.zero.fiftygramx.portfolio\x1aCcommunity/apps/gramx/fifty/zero/fiftygramx/portfolio/entities.proto2\xba\x02\n" +
+	"Lcommunity/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27010_service.proto\x124community.apps.gramx.fifty.zero.fiftygramx.portfolio\x1aCcommunity/apps/gramx/fifty/zero/fiftygramx/portfolio/entities.proto2\xaa\x01\n" +
 	"\x18EAMV27010DiscoverService\x12\x8d\x01\n" +
-	"\tEAMC27005\x12?.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27009\x1a?.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010\x12\x8d\x01\n" +
-	"\tEAMC27015\x12?.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27027\x1a?.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010BnZlgithub.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/portfolio/services;servicesb\x06proto3"
+	"\tEAMC27005\x12?.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27009\x1a?.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010BnZlgithub.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/fiftygramx/portfolio/services;servicesb\x06proto3"
 
 var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_EAMV27010_service_proto_goTypes = []any{
 	(*entities.EAMV27009)(nil), // 0: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27009
-	(*entities.EAMV27027)(nil), // 1: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27027
-	(*entities.EAMV27010)(nil), // 2: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010
+	(*entities.EAMV27010)(nil), // 1: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010
 }
 var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_EAMV27010_service_proto_depIdxs = []int32{
 	0, // 0: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010DiscoverService.EAMC27005:input_type -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27009
-	1, // 1: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010DiscoverService.EAMC27015:input_type -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27027
-	2, // 2: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010DiscoverService.EAMC27005:output_type -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010
-	2, // 3: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010DiscoverService.EAMC27015:output_type -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010
-	2, // [2:4] is the sub-list for method output_type
-	0, // [0:2] is the sub-list for method input_type
+	1, // 1: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010DiscoverService.EAMC27005:output_type -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010
+	1, // [1:2] is the sub-list for method output_type
+	0, // [0:1] is the sub-list for method input_type
 	0, // [0:0] is the sub-list for extension type_name
 	0, // [0:0] is the sub-list for extension extendee
 	0, // [0:0] is the sub-list for field type_name
