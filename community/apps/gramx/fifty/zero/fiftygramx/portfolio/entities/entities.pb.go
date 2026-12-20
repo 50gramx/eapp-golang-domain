@@ -25911,15 +25911,16 @@ type EAMV27396 struct {
 	Eamvt28601    string                 `protobuf:"bytes,1,opt,name=eamvt28601,proto3" json:"eamvt28601,omitempty"`
 	Eamvt28602    string                 `protobuf:"bytes,2,opt,name=eamvt28602,proto3" json:"eamvt28602,omitempty"`
 	Eamvt28603    string                 `protobuf:"bytes,3,opt,name=eamvt28603,proto3" json:"eamvt28603,omitempty"`
-	Eamvt28604    string                 `protobuf:"bytes,4,opt,name=eamvt28604,proto3" json:"eamvt28604,omitempty"`
-	Eamvt28605    string                 `protobuf:"bytes,5,opt,name=eamvt28605,proto3" json:"eamvt28605,omitempty"`
-	Eamvt28606    string                 `protobuf:"bytes,6,opt,name=eamvt28606,proto3" json:"eamvt28606,omitempty"`
-	Eamvt28607    string                 `protobuf:"bytes,7,opt,name=eamvt28607,proto3" json:"eamvt28607,omitempty"`
-	Eamvt28608    string                 `protobuf:"bytes,8,opt,name=eamvt28608,proto3" json:"eamvt28608,omitempty"`
-	Eamvt28609    string                 `protobuf:"bytes,9,opt,name=eamvt28609,proto3" json:"eamvt28609,omitempty"`
-	Eamvt28610    string                 `protobuf:"bytes,10,opt,name=eamvt28610,proto3" json:"eamvt28610,omitempty"`
-	Eamvt28611    string                 `protobuf:"bytes,11,opt,name=eamvt28611,proto3" json:"eamvt28611,omitempty"`
-	Eamvt28612    string                 `protobuf:"bytes,12,opt,name=eamvt28612,proto3" json:"eamvt28612,omitempty"`
+	Eamvt31166    string                 `protobuf:"bytes,4,opt,name=eamvt31166,proto3" json:"eamvt31166,omitempty"`
+	Eamvt28604    string                 `protobuf:"bytes,5,opt,name=eamvt28604,proto3" json:"eamvt28604,omitempty"`
+	Eamvt28605    string                 `protobuf:"bytes,6,opt,name=eamvt28605,proto3" json:"eamvt28605,omitempty"`
+	Eamvt28606    string                 `protobuf:"bytes,7,opt,name=eamvt28606,proto3" json:"eamvt28606,omitempty"`
+	Eamvt28607    string                 `protobuf:"bytes,8,opt,name=eamvt28607,proto3" json:"eamvt28607,omitempty"`
+	Eamvt28608    string                 `protobuf:"bytes,9,opt,name=eamvt28608,proto3" json:"eamvt28608,omitempty"`
+	Eamvt28609    string                 `protobuf:"bytes,10,opt,name=eamvt28609,proto3" json:"eamvt28609,omitempty"`
+	Eamvt28610    string                 `protobuf:"bytes,11,opt,name=eamvt28610,proto3" json:"eamvt28610,omitempty"`
+	Eamvt28611    string                 `protobuf:"bytes,12,opt,name=eamvt28611,proto3" json:"eamvt28611,omitempty"`
+	Eamvt28612    string                 `protobuf:"bytes,13,opt,name=eamvt28612,proto3" json:"eamvt28612,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -25971,6 +25972,13 @@ func (x *EAMV27396) GetEamvt28602() string {
 func (x *EAMV27396) GetEamvt28603() string {
 	if x != nil {
 		return x.Eamvt28603
+	}
+	return ""
+}
+
+func (x *EAMV27396) GetEamvt31166() string {
+	if x != nil {
+		return x.Eamvt31166
 	}
 	return ""
 }
@@ -33812,7 +33820,7 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt28571\x12\x1e\n" +
 	"\n" +
 	"eamvt28572\x18\x02 \x01(\tR\n" +
-	"eamvt28572\"\x8b\x03\n" +
+	"eamvt28572\"\xab\x03\n" +
 	"\tEAMV27396\x12\x1e\n" +
 	"\n" +
 	"eamvt28601\x18\x01 \x01(\tR\n" +
@@ -33824,32 +33832,35 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt28603\x18\x03 \x01(\tR\n" +
 	"eamvt28603\x12\x1e\n" +
 	"\n" +
-	"eamvt28604\x18\x04 \x01(\tR\n" +
+	"eamvt31166\x18\x04 \x01(\tR\n" +
+	"eamvt31166\x12\x1e\n" +
+	"\n" +
+	"eamvt28604\x18\x05 \x01(\tR\n" +
 	"eamvt28604\x12\x1e\n" +
 	"\n" +
-	"eamvt28605\x18\x05 \x01(\tR\n" +
+	"eamvt28605\x18\x06 \x01(\tR\n" +
 	"eamvt28605\x12\x1e\n" +
 	"\n" +
-	"eamvt28606\x18\x06 \x01(\tR\n" +
+	"eamvt28606\x18\a \x01(\tR\n" +
 	"eamvt28606\x12\x1e\n" +
 	"\n" +
-	"eamvt28607\x18\a \x01(\tR\n" +
+	"eamvt28607\x18\b \x01(\tR\n" +
 	"eamvt28607\x12\x1e\n" +
 	"\n" +
-	"eamvt28608\x18\b \x01(\tR\n" +
+	"eamvt28608\x18\t \x01(\tR\n" +
 	"eamvt28608\x12\x1e\n" +
 	"\n" +
-	"eamvt28609\x18\t \x01(\tR\n" +
+	"eamvt28609\x18\n" +
+	" \x01(\tR\n" +
 	"eamvt28609\x12\x1e\n" +
 	"\n" +
-	"eamvt28610\x18\n" +
-	" \x01(\tR\n" +
+	"eamvt28610\x18\v \x01(\tR\n" +
 	"eamvt28610\x12\x1e\n" +
 	"\n" +
-	"eamvt28611\x18\v \x01(\tR\n" +
+	"eamvt28611\x18\f \x01(\tR\n" +
 	"eamvt28611\x12\x1e\n" +
 	"\n" +
-	"eamvt28612\x18\f \x01(\tR\n" +
+	"eamvt28612\x18\r \x01(\tR\n" +
 	"eamvt28612\"\xd4\x06\n" +
 	"\tEAMV27397\x12\x1e\n" +
 	"\n" +
