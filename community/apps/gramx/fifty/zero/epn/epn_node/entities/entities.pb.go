@@ -129,6 +129,7 @@ func (x *EAMV14002) GetEamvt14004() *structpb.ListValue {
 type EAMV14003 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Eamvt14005    string                 `protobuf:"bytes,1,opt,name=eamvt14005,proto3" json:"eamvt14005,omitempty"`
+	Eamvt14022    string                 `protobuf:"bytes,2,opt,name=eamvt14022,proto3" json:"eamvt14022,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -170,11 +171,19 @@ func (x *EAMV14003) GetEamvt14005() string {
 	return ""
 }
 
+func (x *EAMV14003) GetEamvt14022() string {
+	if x != nil {
+		return x.Eamvt14022
+	}
+	return ""
+}
+
 type EAMV14004 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Eamvt14006    string                 `protobuf:"bytes,1,opt,name=eamvt14006,proto3" json:"eamvt14006,omitempty"`
 	Eamvt14007    string                 `protobuf:"bytes,2,opt,name=eamvt14007,proto3" json:"eamvt14007,omitempty"`
 	Eamvt14008    *structpb.ListValue    `protobuf:"bytes,3,opt,name=eamvt14008,proto3" json:"eamvt14008,omitempty"`
+	Eamvt14021    *structpb.ListValue    `protobuf:"bytes,4,opt,name=eamvt14021,proto3" json:"eamvt14021,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -226,6 +235,13 @@ func (x *EAMV14004) GetEamvt14007() string {
 func (x *EAMV14004) GetEamvt14008() *structpb.ListValue {
 	if x != nil {
 		return x.Eamvt14008
+	}
+	return nil
+}
+
+func (x *EAMV14004) GetEamvt14021() *structpb.ListValue {
+	if x != nil {
+		return x.Eamvt14021
 	}
 	return nil
 }
@@ -488,11 +504,14 @@ const file_community_apps_gramx_fifty_zero_epn_epn_node_entities_proto_rawDesc =
 	"eamvt14003\x12:\n" +
 	"\n" +
 	"eamvt14004\x18\x03 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
-	"eamvt14004\"+\n" +
+	"eamvt14004\"K\n" +
 	"\tEAMV14003\x12\x1e\n" +
 	"\n" +
 	"eamvt14005\x18\x01 \x01(\tR\n" +
-	"eamvt14005\"\x87\x01\n" +
+	"eamvt14005\x12\x1e\n" +
+	"\n" +
+	"eamvt14022\x18\x02 \x01(\tR\n" +
+	"eamvt14022\"\xc3\x01\n" +
 	"\tEAMV14004\x12\x1e\n" +
 	"\n" +
 	"eamvt14006\x18\x01 \x01(\tR\n" +
@@ -502,7 +521,10 @@ const file_community_apps_gramx_fifty_zero_epn_epn_node_entities_proto_rawDesc =
 	"eamvt14007\x12:\n" +
 	"\n" +
 	"eamvt14008\x18\x03 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
-	"eamvt14008\"+\n" +
+	"eamvt14008\x12:\n" +
+	"\n" +
+	"eamvt14021\x18\x04 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt14021\"+\n" +
 	"\tEAMV14005\x12\x1e\n" +
 	"\n" +
 	"eamvt14009\x18\x01 \x01(\tR\n" +
@@ -572,15 +594,16 @@ var file_community_apps_gramx_fifty_zero_epn_epn_node_entities_proto_depIdxs = [
 	8, // 0: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14002.eamvt14002:type_name -> google.protobuf.ListValue
 	8, // 1: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14002.eamvt14004:type_name -> google.protobuf.ListValue
 	8, // 2: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14004.eamvt14008:type_name -> google.protobuf.ListValue
-	8, // 3: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14006.eamvt14011:type_name -> google.protobuf.ListValue
-	8, // 4: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14006.eamvt14012:type_name -> google.protobuf.ListValue
-	8, // 5: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14006.eamvt14013:type_name -> google.protobuf.ListValue
-	8, // 6: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14006.eamvt14017:type_name -> google.protobuf.ListValue
-	7, // [7:7] is the sub-list for method output_type
-	7, // [7:7] is the sub-list for method input_type
-	7, // [7:7] is the sub-list for extension type_name
-	7, // [7:7] is the sub-list for extension extendee
-	0, // [0:7] is the sub-list for field type_name
+	8, // 3: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14004.eamvt14021:type_name -> google.protobuf.ListValue
+	8, // 4: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14006.eamvt14011:type_name -> google.protobuf.ListValue
+	8, // 5: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14006.eamvt14012:type_name -> google.protobuf.ListValue
+	8, // 6: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14006.eamvt14013:type_name -> google.protobuf.ListValue
+	8, // 7: community.apps.gramx.fifty.zero.epn.epn_node.EAMV14006.eamvt14017:type_name -> google.protobuf.ListValue
+	8, // [8:8] is the sub-list for method output_type
+	8, // [8:8] is the sub-list for method input_type
+	8, // [8:8] is the sub-list for extension type_name
+	8, // [8:8] is the sub-list for extension extendee
+	0, // [0:8] is the sub-list for field type_name
 }
 
 func init() { file_community_apps_gramx_fifty_zero_epn_epn_node_entities_proto_init() }
