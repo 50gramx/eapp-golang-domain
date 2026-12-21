@@ -25,31 +25,35 @@ var File_community_apps_gramx_fifty_zero_epn_epn_circle_EAMV15004_service_proto 
 
 const file_community_apps_gramx_fifty_zero_epn_epn_circle_EAMV15004_service_proto_rawDesc = "" +
 	"\n" +
-	"Fcommunity/apps/gramx/fifty/zero/epn/epn_circle/EAMV15004_service.proto\x12.community.apps.gramx.fifty.zero.epn.epn_circle\x1a=community/apps/gramx/fifty/zero/epn/epn_circle/entities.proto2\xaa\x04\n" +
+	"Fcommunity/apps/gramx/fifty/zero/epn/epn_circle/EAMV15004_service.proto\x12.community.apps.gramx.fifty.zero.epn.epn_circle\x1a=community/apps/gramx/fifty/zero/epn/epn_circle/entities.proto2\xae\x05\n" +
 	"\x18EAMV15004DiscoverService\x12\x81\x01\n" +
 	"\tEAMC15002\x129.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15003\x1a9.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004\x12\x81\x01\n" +
 	"\tEAMC15003\x129.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15005\x1a9.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004\x12\x81\x01\n" +
 	"\tEAMC15004\x129.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15006\x1a9.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004\x12\x81\x01\n" +
-	"\tEAMC15005\x129.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15007\x1a9.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004BhZfgithub.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/epn/epn_circle/services;servicesb\x06proto3"
+	"\tEAMC15005\x129.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15007\x1a9.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004\x12\x81\x01\n" +
+	"\tEAMC15006\x129.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15008\x1a9.community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004BhZfgithub.com/50gramx/eapp-golang-domain/community/apps/gramx/fifty/zero/epn/epn_circle/services;servicesb\x06proto3"
 
 var file_community_apps_gramx_fifty_zero_epn_epn_circle_EAMV15004_service_proto_goTypes = []any{
 	(*entities.EAMV15003)(nil), // 0: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15003
 	(*entities.EAMV15005)(nil), // 1: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15005
 	(*entities.EAMV15006)(nil), // 2: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15006
 	(*entities.EAMV15007)(nil), // 3: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15007
-	(*entities.EAMV15004)(nil), // 4: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
+	(*entities.EAMV15008)(nil), // 4: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15008
+	(*entities.EAMV15004)(nil), // 5: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
 }
 var file_community_apps_gramx_fifty_zero_epn_epn_circle_EAMV15004_service_proto_depIdxs = []int32{
 	0, // 0: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15002:input_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15003
 	1, // 1: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15003:input_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15005
 	2, // 2: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15004:input_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15006
 	3, // 3: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15005:input_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15007
-	4, // 4: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15002:output_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
-	4, // 5: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15003:output_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
-	4, // 6: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15004:output_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
-	4, // 7: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15005:output_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
-	4, // [4:8] is the sub-list for method output_type
-	0, // [0:4] is the sub-list for method input_type
+	4, // 4: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15006:input_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15008
+	5, // 5: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15002:output_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
+	5, // 6: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15003:output_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
+	5, // 7: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15004:output_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
+	5, // 8: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15005:output_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
+	5, // 9: community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004DiscoverService.EAMC15006:output_type -> community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15004
+	5, // [5:10] is the sub-list for method output_type
+	0, // [0:5] is the sub-list for method input_type
 	0, // [0:0] is the sub-list for extension type_name
 	0, // [0:0] is the sub-list for extension extendee
 	0, // [0:0] is the sub-list for field type_name
