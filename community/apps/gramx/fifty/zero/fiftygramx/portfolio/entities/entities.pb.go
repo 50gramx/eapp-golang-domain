@@ -85,8 +85,10 @@ func (x *EAMV27001) GetEamvt27003() string {
 type EAMV27002 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Eamvt27004    *structpb.ListValue    `protobuf:"bytes,1,opt,name=eamvt27004,proto3" json:"eamvt27004,omitempty"`
-	Eamvt27005    string                 `protobuf:"bytes,2,opt,name=eamvt27005,proto3" json:"eamvt27005,omitempty"`
-	Eamvt28559    string                 `protobuf:"bytes,3,opt,name=eamvt28559,proto3" json:"eamvt28559,omitempty"`
+	Eamvt28811    *structpb.Struct       `protobuf:"bytes,2,opt,name=eamvt28811,proto3" json:"eamvt28811,omitempty"`
+	Eamvt28812    string                 `protobuf:"bytes,3,opt,name=eamvt28812,proto3" json:"eamvt28812,omitempty"`
+	Eamvt27005    string                 `protobuf:"bytes,4,opt,name=eamvt27005,proto3" json:"eamvt27005,omitempty"`
+	Eamvt28559    string                 `protobuf:"bytes,5,opt,name=eamvt28559,proto3" json:"eamvt28559,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -126,6 +128,20 @@ func (x *EAMV27002) GetEamvt27004() *structpb.ListValue {
 		return x.Eamvt27004
 	}
 	return nil
+}
+
+func (x *EAMV27002) GetEamvt28811() *structpb.Struct {
+	if x != nil {
+		return x.Eamvt28811
+	}
+	return nil
+}
+
+func (x *EAMV27002) GetEamvt28812() string {
+	if x != nil {
+		return x.Eamvt28812
+	}
+	return ""
 }
 
 func (x *EAMV27002) GetEamvt27005() string {
@@ -868,15 +884,16 @@ func (x *EAMV27020) GetEamvt27043() string {
 
 type EAMV27021 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
-	Eamvt27044    *structpb.Struct       `protobuf:"bytes,1,opt,name=eamvt27044,proto3" json:"eamvt27044,omitempty"`
-	Eamvt27045    *structpb.ListValue    `protobuf:"bytes,2,opt,name=eamvt27045,proto3" json:"eamvt27045,omitempty"`
-	Eamvt27046    *structpb.ListValue    `protobuf:"bytes,3,opt,name=eamvt27046,proto3" json:"eamvt27046,omitempty"`
-	Eamvt27047    string                 `protobuf:"bytes,4,opt,name=eamvt27047,proto3" json:"eamvt27047,omitempty"`
-	Eamvt27048    *structpb.Struct       `protobuf:"bytes,5,opt,name=eamvt27048,proto3" json:"eamvt27048,omitempty"`
-	Eamvt27049    *structpb.ListValue    `protobuf:"bytes,6,opt,name=eamvt27049,proto3" json:"eamvt27049,omitempty"`
-	Eamvt27050    string                 `protobuf:"bytes,7,opt,name=eamvt27050,proto3" json:"eamvt27050,omitempty"`
-	Eamvt28710    *structpb.ListValue    `protobuf:"bytes,8,opt,name=eamvt28710,proto3" json:"eamvt28710,omitempty"`
-	Eamvt28711    *structpb.ListValue    `protobuf:"bytes,9,opt,name=eamvt28711,proto3" json:"eamvt28711,omitempty"`
+	Eamvt28810    bool                   `protobuf:"varint,1,opt,name=eamvt28810,proto3" json:"eamvt28810,omitempty"`
+	Eamvt27044    *structpb.Struct       `protobuf:"bytes,2,opt,name=eamvt27044,proto3" json:"eamvt27044,omitempty"`
+	Eamvt27045    *structpb.ListValue    `protobuf:"bytes,3,opt,name=eamvt27045,proto3" json:"eamvt27045,omitempty"`
+	Eamvt27046    *structpb.ListValue    `protobuf:"bytes,4,opt,name=eamvt27046,proto3" json:"eamvt27046,omitempty"`
+	Eamvt27047    string                 `protobuf:"bytes,5,opt,name=eamvt27047,proto3" json:"eamvt27047,omitempty"`
+	Eamvt27048    *structpb.Struct       `protobuf:"bytes,6,opt,name=eamvt27048,proto3" json:"eamvt27048,omitempty"`
+	Eamvt27049    *structpb.ListValue    `protobuf:"bytes,7,opt,name=eamvt27049,proto3" json:"eamvt27049,omitempty"`
+	Eamvt27050    string                 `protobuf:"bytes,8,opt,name=eamvt27050,proto3" json:"eamvt27050,omitempty"`
+	Eamvt28710    *structpb.ListValue    `protobuf:"bytes,9,opt,name=eamvt28710,proto3" json:"eamvt28710,omitempty"`
+	Eamvt28711    *structpb.ListValue    `protobuf:"bytes,10,opt,name=eamvt28711,proto3" json:"eamvt28711,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -909,6 +926,13 @@ func (x *EAMV27021) ProtoReflect() protoreflect.Message {
 // Deprecated: Use EAMV27021.ProtoReflect.Descriptor instead.
 func (*EAMV27021) Descriptor() ([]byte, []int) {
 	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{13}
+}
+
+func (x *EAMV27021) GetEamvt28810() bool {
+	if x != nil {
+		return x.Eamvt28810
+	}
+	return false
 }
 
 func (x *EAMV27021) GetEamvt27044() *structpb.Struct {
@@ -21116,12 +21140,22 @@ func (x *EAMV27330) GetEamvt28258() string {
 
 type EAMV27334 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
-	Eamvt28268    string                 `protobuf:"bytes,1,opt,name=eamvt28268,proto3" json:"eamvt28268,omitempty"`
-	Eamvt28269    []*EAMV27330           `protobuf:"bytes,2,rep,name=eamvt28269,proto3" json:"eamvt28269,omitempty"`
-	Eamvt28270    string                 `protobuf:"bytes,3,opt,name=eamvt28270,proto3" json:"eamvt28270,omitempty"`
-	Eamvt28271    string                 `protobuf:"bytes,4,opt,name=eamvt28271,proto3" json:"eamvt28271,omitempty"`
-	Eamvt28272    bool                   `protobuf:"varint,5,opt,name=eamvt28272,proto3" json:"eamvt28272,omitempty"`
-	Eamvt28273    string                 `protobuf:"bytes,6,opt,name=eamvt28273,proto3" json:"eamvt28273,omitempty"`
+	Eamvt28790    bool                   `protobuf:"varint,1,opt,name=eamvt28790,proto3" json:"eamvt28790,omitempty"`
+	Eamvt28791    bool                   `protobuf:"varint,2,opt,name=eamvt28791,proto3" json:"eamvt28791,omitempty"`
+	Eamvt28792    bool                   `protobuf:"varint,3,opt,name=eamvt28792,proto3" json:"eamvt28792,omitempty"`
+	Eamvt28793    bool                   `protobuf:"varint,4,opt,name=eamvt28793,proto3" json:"eamvt28793,omitempty"`
+	Eamvt28794    bool                   `protobuf:"varint,5,opt,name=eamvt28794,proto3" json:"eamvt28794,omitempty"`
+	Eamvt28795    bool                   `protobuf:"varint,6,opt,name=eamvt28795,proto3" json:"eamvt28795,omitempty"`
+	Eamvt28796    bool                   `protobuf:"varint,7,opt,name=eamvt28796,proto3" json:"eamvt28796,omitempty"`
+	Eamvt28797    bool                   `protobuf:"varint,8,opt,name=eamvt28797,proto3" json:"eamvt28797,omitempty"`
+	Eamvt28798    bool                   `protobuf:"varint,9,opt,name=eamvt28798,proto3" json:"eamvt28798,omitempty"`
+	Eamvt28799    bool                   `protobuf:"varint,10,opt,name=eamvt28799,proto3" json:"eamvt28799,omitempty"`
+	Eamvt28268    string                 `protobuf:"bytes,11,opt,name=eamvt28268,proto3" json:"eamvt28268,omitempty"`
+	Eamvt28269    []*EAMV27330           `protobuf:"bytes,12,rep,name=eamvt28269,proto3" json:"eamvt28269,omitempty"`
+	Eamvt28270    string                 `protobuf:"bytes,13,opt,name=eamvt28270,proto3" json:"eamvt28270,omitempty"`
+	Eamvt28271    string                 `protobuf:"bytes,14,opt,name=eamvt28271,proto3" json:"eamvt28271,omitempty"`
+	Eamvt28272    bool                   `protobuf:"varint,15,opt,name=eamvt28272,proto3" json:"eamvt28272,omitempty"`
+	Eamvt28273    string                 `protobuf:"bytes,16,opt,name=eamvt28273,proto3" json:"eamvt28273,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -21154,6 +21188,76 @@ func (x *EAMV27334) ProtoReflect() protoreflect.Message {
 // Deprecated: Use EAMV27334.ProtoReflect.Descriptor instead.
 func (*EAMV27334) Descriptor() ([]byte, []int) {
 	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{311}
+}
+
+func (x *EAMV27334) GetEamvt28790() bool {
+	if x != nil {
+		return x.Eamvt28790
+	}
+	return false
+}
+
+func (x *EAMV27334) GetEamvt28791() bool {
+	if x != nil {
+		return x.Eamvt28791
+	}
+	return false
+}
+
+func (x *EAMV27334) GetEamvt28792() bool {
+	if x != nil {
+		return x.Eamvt28792
+	}
+	return false
+}
+
+func (x *EAMV27334) GetEamvt28793() bool {
+	if x != nil {
+		return x.Eamvt28793
+	}
+	return false
+}
+
+func (x *EAMV27334) GetEamvt28794() bool {
+	if x != nil {
+		return x.Eamvt28794
+	}
+	return false
+}
+
+func (x *EAMV27334) GetEamvt28795() bool {
+	if x != nil {
+		return x.Eamvt28795
+	}
+	return false
+}
+
+func (x *EAMV27334) GetEamvt28796() bool {
+	if x != nil {
+		return x.Eamvt28796
+	}
+	return false
+}
+
+func (x *EAMV27334) GetEamvt28797() bool {
+	if x != nil {
+		return x.Eamvt28797
+	}
+	return false
+}
+
+func (x *EAMV27334) GetEamvt28798() bool {
+	if x != nil {
+		return x.Eamvt28798
+	}
+	return false
+}
+
+func (x *EAMV27334) GetEamvt28799() bool {
+	if x != nil {
+		return x.Eamvt28799
+	}
+	return false
 }
 
 func (x *EAMV27334) GetEamvt28268() string {
@@ -22016,18 +22120,25 @@ func (x *EAMV27346) GetEamvt28321() string {
 
 type EAMV27348 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
-	Eamvt28331    string                 `protobuf:"bytes,1,opt,name=eamvt28331,proto3" json:"eamvt28331,omitempty"`
-	Eamvt28332    string                 `protobuf:"bytes,2,opt,name=eamvt28332,proto3" json:"eamvt28332,omitempty"`
-	Eamvt28333    string                 `protobuf:"bytes,3,opt,name=eamvt28333,proto3" json:"eamvt28333,omitempty"`
-	Eamvt28334    string                 `protobuf:"bytes,4,opt,name=eamvt28334,proto3" json:"eamvt28334,omitempty"`
-	Eamvt28335    string                 `protobuf:"bytes,5,opt,name=eamvt28335,proto3" json:"eamvt28335,omitempty"`
-	Eamvt28336    string                 `protobuf:"bytes,6,opt,name=eamvt28336,proto3" json:"eamvt28336,omitempty"`
-	Eamvt28337    string                 `protobuf:"bytes,7,opt,name=eamvt28337,proto3" json:"eamvt28337,omitempty"`
-	Eamvt28338    string                 `protobuf:"bytes,8,opt,name=eamvt28338,proto3" json:"eamvt28338,omitempty"`
-	Eamvt28339    string                 `protobuf:"bytes,9,opt,name=eamvt28339,proto3" json:"eamvt28339,omitempty"`
-	Eamvt28340    string                 `protobuf:"bytes,10,opt,name=eamvt28340,proto3" json:"eamvt28340,omitempty"`
-	Eamvt28341    string                 `protobuf:"bytes,11,opt,name=eamvt28341,proto3" json:"eamvt28341,omitempty"`
-	Eamvt28342    string                 `protobuf:"bytes,12,opt,name=eamvt28342,proto3" json:"eamvt28342,omitempty"`
+	Eamvt28800    bool                   `protobuf:"varint,1,opt,name=eamvt28800,proto3" json:"eamvt28800,omitempty"`
+	Eamvt28801    bool                   `protobuf:"varint,2,opt,name=eamvt28801,proto3" json:"eamvt28801,omitempty"`
+	Eamvt28802    bool                   `protobuf:"varint,3,opt,name=eamvt28802,proto3" json:"eamvt28802,omitempty"`
+	Eamvt28803    bool                   `protobuf:"varint,4,opt,name=eamvt28803,proto3" json:"eamvt28803,omitempty"`
+	Eamvt28804    bool                   `protobuf:"varint,5,opt,name=eamvt28804,proto3" json:"eamvt28804,omitempty"`
+	Eamvt28805    bool                   `protobuf:"varint,6,opt,name=eamvt28805,proto3" json:"eamvt28805,omitempty"`
+	Eamvt28806    bool                   `protobuf:"varint,7,opt,name=eamvt28806,proto3" json:"eamvt28806,omitempty"`
+	Eamvt28331    string                 `protobuf:"bytes,8,opt,name=eamvt28331,proto3" json:"eamvt28331,omitempty"`
+	Eamvt28332    string                 `protobuf:"bytes,9,opt,name=eamvt28332,proto3" json:"eamvt28332,omitempty"`
+	Eamvt28333    string                 `protobuf:"bytes,10,opt,name=eamvt28333,proto3" json:"eamvt28333,omitempty"`
+	Eamvt28334    string                 `protobuf:"bytes,11,opt,name=eamvt28334,proto3" json:"eamvt28334,omitempty"`
+	Eamvt28335    string                 `protobuf:"bytes,12,opt,name=eamvt28335,proto3" json:"eamvt28335,omitempty"`
+	Eamvt28336    string                 `protobuf:"bytes,13,opt,name=eamvt28336,proto3" json:"eamvt28336,omitempty"`
+	Eamvt28337    string                 `protobuf:"bytes,14,opt,name=eamvt28337,proto3" json:"eamvt28337,omitempty"`
+	Eamvt28338    string                 `protobuf:"bytes,15,opt,name=eamvt28338,proto3" json:"eamvt28338,omitempty"`
+	Eamvt28339    string                 `protobuf:"bytes,16,opt,name=eamvt28339,proto3" json:"eamvt28339,omitempty"`
+	Eamvt28340    string                 `protobuf:"bytes,17,opt,name=eamvt28340,proto3" json:"eamvt28340,omitempty"`
+	Eamvt28341    string                 `protobuf:"bytes,18,opt,name=eamvt28341,proto3" json:"eamvt28341,omitempty"`
+	Eamvt28342    string                 `protobuf:"bytes,19,opt,name=eamvt28342,proto3" json:"eamvt28342,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -22060,6 +22171,55 @@ func (x *EAMV27348) ProtoReflect() protoreflect.Message {
 // Deprecated: Use EAMV27348.ProtoReflect.Descriptor instead.
 func (*EAMV27348) Descriptor() ([]byte, []int) {
 	return file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_rawDescGZIP(), []int{324}
+}
+
+func (x *EAMV27348) GetEamvt28800() bool {
+	if x != nil {
+		return x.Eamvt28800
+	}
+	return false
+}
+
+func (x *EAMV27348) GetEamvt28801() bool {
+	if x != nil {
+		return x.Eamvt28801
+	}
+	return false
+}
+
+func (x *EAMV27348) GetEamvt28802() bool {
+	if x != nil {
+		return x.Eamvt28802
+	}
+	return false
+}
+
+func (x *EAMV27348) GetEamvt28803() bool {
+	if x != nil {
+		return x.Eamvt28803
+	}
+	return false
+}
+
+func (x *EAMV27348) GetEamvt28804() bool {
+	if x != nil {
+		return x.Eamvt28804
+	}
+	return false
+}
+
+func (x *EAMV27348) GetEamvt28805() bool {
+	if x != nil {
+		return x.Eamvt28805
+	}
+	return false
+}
+
+func (x *EAMV27348) GetEamvt28806() bool {
+	if x != nil {
+		return x.Eamvt28806
+	}
+	return false
 }
 
 func (x *EAMV27348) GetEamvt28331() string {
@@ -29652,16 +29812,22 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt27002\x12\x1e\n" +
 	"\n" +
 	"eamvt27003\x18\x03 \x01(\tR\n" +
-	"eamvt27003\"\x87\x01\n" +
+	"eamvt27003\"\xe0\x01\n" +
 	"\tEAMV27002\x12:\n" +
 	"\n" +
 	"eamvt27004\x18\x01 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
-	"eamvt27004\x12\x1e\n" +
+	"eamvt27004\x127\n" +
 	"\n" +
-	"eamvt27005\x18\x02 \x01(\tR\n" +
+	"eamvt28811\x18\x02 \x01(\v2\x17.google.protobuf.StructR\n" +
+	"eamvt28811\x12\x1e\n" +
+	"\n" +
+	"eamvt28812\x18\x03 \x01(\tR\n" +
+	"eamvt28812\x12\x1e\n" +
+	"\n" +
+	"eamvt27005\x18\x04 \x01(\tR\n" +
 	"eamvt27005\x12\x1e\n" +
 	"\n" +
-	"eamvt28559\x18\x03 \x01(\tR\n" +
+	"eamvt28559\x18\x05 \x01(\tR\n" +
 	"eamvt28559\"\xab\x02\n" +
 	"\tEAMV27003\x12\x1e\n" +
 	"\n" +
@@ -29796,34 +29962,38 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"\tEAMV27020\x12\x1e\n" +
 	"\n" +
 	"eamvt27043\x18\x01 \x01(\tR\n" +
-	"eamvt27043\"\xe9\x03\n" +
-	"\tEAMV27021\x127\n" +
+	"eamvt27043\"\x89\x04\n" +
+	"\tEAMV27021\x12\x1e\n" +
 	"\n" +
-	"eamvt27044\x18\x01 \x01(\v2\x17.google.protobuf.StructR\n" +
+	"eamvt28810\x18\x01 \x01(\bR\n" +
+	"eamvt28810\x127\n" +
+	"\n" +
+	"eamvt27044\x18\x02 \x01(\v2\x17.google.protobuf.StructR\n" +
 	"eamvt27044\x12:\n" +
 	"\n" +
-	"eamvt27045\x18\x02 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt27045\x18\x03 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
 	"eamvt27045\x12:\n" +
 	"\n" +
-	"eamvt27046\x18\x03 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt27046\x18\x04 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
 	"eamvt27046\x12\x1e\n" +
 	"\n" +
-	"eamvt27047\x18\x04 \x01(\tR\n" +
+	"eamvt27047\x18\x05 \x01(\tR\n" +
 	"eamvt27047\x127\n" +
 	"\n" +
-	"eamvt27048\x18\x05 \x01(\v2\x17.google.protobuf.StructR\n" +
+	"eamvt27048\x18\x06 \x01(\v2\x17.google.protobuf.StructR\n" +
 	"eamvt27048\x12:\n" +
 	"\n" +
-	"eamvt27049\x18\x06 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt27049\x18\a \x01(\v2\x1a.google.protobuf.ListValueR\n" +
 	"eamvt27049\x12\x1e\n" +
 	"\n" +
-	"eamvt27050\x18\a \x01(\tR\n" +
+	"eamvt27050\x18\b \x01(\tR\n" +
 	"eamvt27050\x12:\n" +
 	"\n" +
-	"eamvt28710\x18\b \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt28710\x18\t \x01(\v2\x1a.google.protobuf.ListValueR\n" +
 	"eamvt28710\x12:\n" +
 	"\n" +
-	"eamvt28711\x18\t \x01(\v2\x1a.google.protobuf.ListValueR\n" +
+	"eamvt28711\x18\n" +
+	" \x01(\v2\x1a.google.protobuf.ListValueR\n" +
 	"eamvt28711\"\xe7\x01\n" +
 	"\tEAMV27022\x12\x1e\n" +
 	"\n" +
@@ -33673,25 +33843,56 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt28257\x12\x1e\n" +
 	"\n" +
 	"eamvt28258\x18\x02 \x01(\tR\n" +
-	"eamvt28258\"\x8c\x02\n" +
+	"eamvt28258\"\xcc\x04\n" +
 	"\tEAMV27334\x12\x1e\n" +
 	"\n" +
-	"eamvt28268\x18\x01 \x01(\tR\n" +
+	"eamvt28790\x18\x01 \x01(\bR\n" +
+	"eamvt28790\x12\x1e\n" +
+	"\n" +
+	"eamvt28791\x18\x02 \x01(\bR\n" +
+	"eamvt28791\x12\x1e\n" +
+	"\n" +
+	"eamvt28792\x18\x03 \x01(\bR\n" +
+	"eamvt28792\x12\x1e\n" +
+	"\n" +
+	"eamvt28793\x18\x04 \x01(\bR\n" +
+	"eamvt28793\x12\x1e\n" +
+	"\n" +
+	"eamvt28794\x18\x05 \x01(\bR\n" +
+	"eamvt28794\x12\x1e\n" +
+	"\n" +
+	"eamvt28795\x18\x06 \x01(\bR\n" +
+	"eamvt28795\x12\x1e\n" +
+	"\n" +
+	"eamvt28796\x18\a \x01(\bR\n" +
+	"eamvt28796\x12\x1e\n" +
+	"\n" +
+	"eamvt28797\x18\b \x01(\bR\n" +
+	"eamvt28797\x12\x1e\n" +
+	"\n" +
+	"eamvt28798\x18\t \x01(\bR\n" +
+	"eamvt28798\x12\x1e\n" +
+	"\n" +
+	"eamvt28799\x18\n" +
+	" \x01(\bR\n" +
+	"eamvt28799\x12\x1e\n" +
+	"\n" +
+	"eamvt28268\x18\v \x01(\tR\n" +
 	"eamvt28268\x12_\n" +
 	"\n" +
-	"eamvt28269\x18\x02 \x03(\v2?.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330R\n" +
+	"eamvt28269\x18\f \x03(\v2?.community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330R\n" +
 	"eamvt28269\x12\x1e\n" +
 	"\n" +
-	"eamvt28270\x18\x03 \x01(\tR\n" +
+	"eamvt28270\x18\r \x01(\tR\n" +
 	"eamvt28270\x12\x1e\n" +
 	"\n" +
-	"eamvt28271\x18\x04 \x01(\tR\n" +
+	"eamvt28271\x18\x0e \x01(\tR\n" +
 	"eamvt28271\x12\x1e\n" +
 	"\n" +
-	"eamvt28272\x18\x05 \x01(\bR\n" +
+	"eamvt28272\x18\x0f \x01(\bR\n" +
 	"eamvt28272\x12\x1e\n" +
 	"\n" +
-	"eamvt28273\x18\x06 \x01(\tR\n" +
+	"eamvt28273\x18\x10 \x01(\tR\n" +
 	"eamvt28273\"k\n" +
 	"\tEAMV27335\x12\x1e\n" +
 	"\n" +
@@ -33848,44 +34049,65 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"\tEAMV27346\x12\x1e\n" +
 	"\n" +
 	"eamvt28321\x18\x01 \x01(\tR\n" +
-	"eamvt28321\"\x8b\x03\n" +
+	"eamvt28321\"\xeb\x04\n" +
 	"\tEAMV27348\x12\x1e\n" +
 	"\n" +
-	"eamvt28331\x18\x01 \x01(\tR\n" +
+	"eamvt28800\x18\x01 \x01(\bR\n" +
+	"eamvt28800\x12\x1e\n" +
+	"\n" +
+	"eamvt28801\x18\x02 \x01(\bR\n" +
+	"eamvt28801\x12\x1e\n" +
+	"\n" +
+	"eamvt28802\x18\x03 \x01(\bR\n" +
+	"eamvt28802\x12\x1e\n" +
+	"\n" +
+	"eamvt28803\x18\x04 \x01(\bR\n" +
+	"eamvt28803\x12\x1e\n" +
+	"\n" +
+	"eamvt28804\x18\x05 \x01(\bR\n" +
+	"eamvt28804\x12\x1e\n" +
+	"\n" +
+	"eamvt28805\x18\x06 \x01(\bR\n" +
+	"eamvt28805\x12\x1e\n" +
+	"\n" +
+	"eamvt28806\x18\a \x01(\bR\n" +
+	"eamvt28806\x12\x1e\n" +
+	"\n" +
+	"eamvt28331\x18\b \x01(\tR\n" +
 	"eamvt28331\x12\x1e\n" +
 	"\n" +
-	"eamvt28332\x18\x02 \x01(\tR\n" +
+	"eamvt28332\x18\t \x01(\tR\n" +
 	"eamvt28332\x12\x1e\n" +
 	"\n" +
-	"eamvt28333\x18\x03 \x01(\tR\n" +
+	"eamvt28333\x18\n" +
+	" \x01(\tR\n" +
 	"eamvt28333\x12\x1e\n" +
 	"\n" +
-	"eamvt28334\x18\x04 \x01(\tR\n" +
+	"eamvt28334\x18\v \x01(\tR\n" +
 	"eamvt28334\x12\x1e\n" +
 	"\n" +
-	"eamvt28335\x18\x05 \x01(\tR\n" +
+	"eamvt28335\x18\f \x01(\tR\n" +
 	"eamvt28335\x12\x1e\n" +
 	"\n" +
-	"eamvt28336\x18\x06 \x01(\tR\n" +
+	"eamvt28336\x18\r \x01(\tR\n" +
 	"eamvt28336\x12\x1e\n" +
 	"\n" +
-	"eamvt28337\x18\a \x01(\tR\n" +
+	"eamvt28337\x18\x0e \x01(\tR\n" +
 	"eamvt28337\x12\x1e\n" +
 	"\n" +
-	"eamvt28338\x18\b \x01(\tR\n" +
+	"eamvt28338\x18\x0f \x01(\tR\n" +
 	"eamvt28338\x12\x1e\n" +
 	"\n" +
-	"eamvt28339\x18\t \x01(\tR\n" +
+	"eamvt28339\x18\x10 \x01(\tR\n" +
 	"eamvt28339\x12\x1e\n" +
 	"\n" +
-	"eamvt28340\x18\n" +
-	" \x01(\tR\n" +
+	"eamvt28340\x18\x11 \x01(\tR\n" +
 	"eamvt28340\x12\x1e\n" +
 	"\n" +
-	"eamvt28341\x18\v \x01(\tR\n" +
+	"eamvt28341\x18\x12 \x01(\tR\n" +
 	"eamvt28341\x12\x1e\n" +
 	"\n" +
-	"eamvt28342\x18\f \x01(\tR\n" +
+	"eamvt28342\x18\x13 \x01(\tR\n" +
 	"eamvt28342\"\xab\x02\n" +
 	"\tEAMV27347\x12\x1e\n" +
 	"\n" +
@@ -35862,231 +36084,232 @@ var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_goT
 }
 var file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_depIdxs = []int32{
 	428, // 0: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27002.eamvt27004:type_name -> google.protobuf.ListValue
-	429, // 1: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27006.eamvt27023:type_name -> google.protobuf.Struct
-	428, // 2: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27033:type_name -> google.protobuf.ListValue
-	428, // 3: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27034:type_name -> google.protobuf.ListValue
-	428, // 4: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27035:type_name -> google.protobuf.ListValue
-	428, // 5: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt31147:type_name -> google.protobuf.ListValue
-	428, // 6: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27012.eamvt31145:type_name -> google.protobuf.ListValue
-	429, // 7: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27012.eamvt31146:type_name -> google.protobuf.Struct
-	429, // 8: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27044:type_name -> google.protobuf.Struct
-	428, // 9: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27045:type_name -> google.protobuf.ListValue
-	428, // 10: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27046:type_name -> google.protobuf.ListValue
-	429, // 11: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27048:type_name -> google.protobuf.Struct
-	428, // 12: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27049:type_name -> google.protobuf.ListValue
-	428, // 13: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt28710:type_name -> google.protobuf.ListValue
-	428, // 14: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt28711:type_name -> google.protobuf.ListValue
-	428, // 15: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27022.eamvt27056:type_name -> google.protobuf.ListValue
-	428, // 16: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27025.eamvt27064:type_name -> google.protobuf.ListValue
-	428, // 17: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27026.eamvt27065:type_name -> google.protobuf.ListValue
-	428, // 18: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV31039.eamvt31139:type_name -> google.protobuf.ListValue
-	428, // 19: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV31039.eamvt31140:type_name -> google.protobuf.ListValue
-	429, // 20: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV31039.eamvt31142:type_name -> google.protobuf.Struct
-	428, // 21: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27028.eamvt27073:type_name -> google.protobuf.ListValue
-	429, // 22: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27028.eamvt31150:type_name -> google.protobuf.Struct
-	428, // 23: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.eamvt27077:type_name -> google.protobuf.ListValue
-	428, // 24: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.eamvt27078:type_name -> google.protobuf.ListValue
-	428, // 25: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27030.eamvt27086:type_name -> google.protobuf.ListValue
-	428, // 26: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27030.eamvt27416:type_name -> google.protobuf.ListValue
-	428, // 27: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033.eamvt27091:type_name -> google.protobuf.ListValue
-	428, // 28: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033.eamvt27146:type_name -> google.protobuf.ListValue
-	429, // 29: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036.eamvt27101:type_name -> google.protobuf.Struct
-	429, // 30: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036.eamvt27102:type_name -> google.protobuf.Struct
-	429, // 31: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27039.eamvt27118:type_name -> google.protobuf.Struct
-	428, // 32: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27038.eamvt27112:type_name -> google.protobuf.ListValue
-	428, // 33: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27042.eamvt27122:type_name -> google.protobuf.ListValue
-	429, // 34: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046.eamvt27143:type_name -> google.protobuf.Struct
-	428, // 35: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046.eamvt27144:type_name -> google.protobuf.ListValue
-	429, // 36: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049.eamvt27156:type_name -> google.protobuf.Struct
-	428, // 37: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049.eamvt27157:type_name -> google.protobuf.ListValue
-	429, // 38: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049.eamvt27158:type_name -> google.protobuf.Struct
-	428, // 39: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27051.eamvt27162:type_name -> google.protobuf.ListValue
-	429, // 40: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27051.eamvt27163:type_name -> google.protobuf.Struct
-	429, // 41: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27055.eamvt27175:type_name -> google.protobuf.Struct
-	428, // 42: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27055.eamvt27176:type_name -> google.protobuf.ListValue
-	428, // 43: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27057.eamvt27179:type_name -> google.protobuf.ListValue
-	429, // 44: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27059.eamvt27182:type_name -> google.protobuf.Struct
-	56,  // 45: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27077.eamvt27309:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27065
-	57,  // 46: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27065.eamvt27237:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27063
-	58,  // 47: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27065.eamvt27238:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27064
-	62,  // 48: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27078.eamvt27311:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27067
-	63,  // 49: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27067.eamvt27249:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27066
-	68,  // 50: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27079.eamvt27313:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27070
-	69,  // 51: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27070.eamvt27267:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27068
-	70,  // 52: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27070.eamvt27268:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27069
-	74,  // 53: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27315:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
-	74,  // 54: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27316:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
-	74,  // 55: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27317:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
-	74,  // 56: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27318:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
-	75,  // 57: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27319:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27073
-	76,  // 58: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27073.eamvt27283:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27072
-	74,  // 59: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27081.eamvt27323:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
-	82,  // 60: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27082.eamvt27325:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27076
-	83,  // 61: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27076.eamvt27307:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27074
-	84,  // 62: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27076.eamvt27308:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27075
-	82,  // 63: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27083.eamvt27328:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27076
-	94,  // 64: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27104.eamvt27409:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27103
-	97,  // 65: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27106.eamvt27414:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27105
-	100, // 66: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27109.eamvt27426:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27112
-	101, // 67: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27112.eamvt27435:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27113
-	105, // 68: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27111.eamvt27429:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27114
-	108, // 69: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27117.eamvt27452:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27118
-	101, // 70: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27118.eamvt27458:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27113
-	109, // 71: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27118.eamvt27459:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27119
-	114, // 72: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27126.eamvt27495:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127
-	115, // 73: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127.eamvt27501:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27128
-	115, // 74: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127.eamvt27502:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27128
-	116, // 75: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127.eamvt27503:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27129
-	117, // 76: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127.eamvt27504:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27130
-	124, // 77: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27137.eamvt27560:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27133
-	125, // 78: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27133.eamvt27539:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27131
-	126, // 79: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27133.eamvt27540:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27132
-	131, // 80: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27140.eamvt27565:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27138
-	134, // 81: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27147.eamvt27599:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27143
-	135, // 82: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27143.eamvt27581:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27141
-	136, // 83: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27143.eamvt27582:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27142
-	141, // 84: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27150.eamvt27604:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27148
-	145, // 85: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27156.eamvt27628:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27153
-	146, // 86: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27153.eamvt27618:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27152
-	150, // 87: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27159.eamvt27633:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27157
-	153, // 88: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27164.eamvt27654:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27161
-	154, // 89: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27161.eamvt27644:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27160
-	158, // 90: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27167.eamvt27659:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27165
-	161, // 91: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27172.eamvt27680:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27169
-	162, // 92: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27169.eamvt27670:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27168
-	166, // 93: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27175.eamvt27685:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27173
-	169, // 94: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27182.eamvt27721:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27178
-	170, // 95: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27178.eamvt27702:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27176
-	171, // 96: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27178.eamvt27703:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27177
-	176, // 97: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27185.eamvt27726:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27183
-	180, // 98: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27195.eamvt27776:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27190
-	181, // 99: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27190.eamvt27750:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27187
-	182, // 100: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27190.eamvt27751:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27188
-	183, // 101: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27190.eamvt27752:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27189
-	189, // 102: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27198.eamvt27781:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27196
-	193, // 103: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27206.eamvt27820:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27202
-	194, // 104: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27202.eamvt27801:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27200
-	195, // 105: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27202.eamvt27802:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27201
-	200, // 106: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27209.eamvt27825:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27207
-	204, // 107: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27219.eamvt27873:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27214
-	205, // 108: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27214.eamvt27848:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27211
-	206, // 109: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27214.eamvt27849:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27212
-	207, // 110: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27214.eamvt27850:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27213
-	213, // 111: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27222.eamvt27878:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27220
-	217, // 112: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27230.eamvt27913:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27226
-	218, // 113: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27226.eamvt27896:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27224
-	219, // 114: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27226.eamvt27897:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27225
-	224, // 115: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27233.eamvt27918:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27231
-	227, // 116: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27240.eamvt27950:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27236
-	228, // 117: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27236.eamvt27933:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27234
-	229, // 118: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27236.eamvt27934:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27235
-	234, // 119: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27243.eamvt27955:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27241
-	238, // 120: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27251.eamvt27992:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27247
-	239, // 121: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27247.eamvt27974:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27245
-	240, // 122: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27247.eamvt27975:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27246
-	245, // 123: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27254.eamvt27997:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27252
-	249, // 124: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27264.eamvt28055:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27259
-	250, // 125: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27259.eamvt28025:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27256
-	251, // 126: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27259.eamvt28026:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27257
-	252, // 127: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27259.eamvt28027:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27258
-	258, // 128: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27267.eamvt28060:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27265
-	261, // 129: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27274.eamvt28092:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27270
-	262, // 130: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27270.eamvt28075:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27268
-	263, // 131: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27270.eamvt28076:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27269
-	268, // 132: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27277.eamvt28097:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27275
-	271, // 133: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27290.eamvt28163:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283
-	272, // 134: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28125:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27278
-	273, // 135: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28126:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27279
-	274, // 136: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28127:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27280
-	275, // 137: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28128:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27281
-	276, // 138: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28129:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27282
-	284, // 139: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27293.eamvt28168:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27291
-	287, // 140: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27303.eamvt28184:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27301
-	288, // 141: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27303.eamvt28185:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27302
-	293, // 142: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27308.eamvt28196:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27307
-	296, // 143: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27311.eamvt28203:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27310
-	302, // 144: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27317.eamvt28218:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27316
-	305, // 145: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28237:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27328
-	305, // 146: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28389:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27328
-	305, // 147: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28390:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27328
-	428, // 148: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28600:type_name -> google.protobuf.ListValue
-	306, // 149: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28252:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27329
-	309, // 150: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27332.eamvt28262:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27331
-	310, // 151: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27332.eamvt28264:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
-	310, // 152: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27331.eamvt28260:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
-	310, // 153: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27334.eamvt28269:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
-	310, // 154: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27336.eamvt28278:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
-	318, // 155: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27341.eamvt28301:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27340
-	318, // 156: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27341.eamvt28302:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27340
-	338, // 157: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27362.eamvt28410:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27361
-	339, // 158: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27362.eamvt28411:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27360
-	342, // 159: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27367.eamvt28426:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27364
-	343, // 160: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27367.eamvt28430:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27366
-	310, // 161: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27364.eamvt28415:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
-	344, // 162: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27366.eamvt28421:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27365
-	347, // 163: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27370.eamvt28445:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27369
-	429, // 164: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28458:type_name -> google.protobuf.Struct
-	428, // 165: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28459:type_name -> google.protobuf.ListValue
-	428, // 166: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28460:type_name -> google.protobuf.ListValue
-	428, // 167: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28461:type_name -> google.protobuf.ListValue
-	428, // 168: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28462:type_name -> google.protobuf.ListValue
-	429, // 169: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27375.eamvt28465:type_name -> google.protobuf.Struct
-	429, // 170: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27377.eamvt28473:type_name -> google.protobuf.Struct
-	429, // 171: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27376.eamvt28467:type_name -> google.protobuf.Struct
-	428, // 172: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27376.eamvt28468:type_name -> google.protobuf.ListValue
-	428, // 173: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27376.eamvt28469:type_name -> google.protobuf.ListValue
-	429, // 174: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27376.eamvt28470:type_name -> google.protobuf.Struct
-	429, // 175: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27379.eamvt28487:type_name -> google.protobuf.Struct
-	428, // 176: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27379.eamvt28488:type_name -> google.protobuf.ListValue
-	428, // 177: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27379.eamvt28489:type_name -> google.protobuf.ListValue
-	429, // 178: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27379.eamvt28490:type_name -> google.protobuf.Struct
-	429, // 179: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27381.eamvt28495:type_name -> google.protobuf.Struct
-	429, // 180: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27383.eamvt28500:type_name -> google.protobuf.Struct
-	429, // 181: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27385.eamvt28512:type_name -> google.protobuf.Struct
-	428, // 182: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27385.eamvt28513:type_name -> google.protobuf.ListValue
-	429, // 183: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27390.eamvt28560:type_name -> google.protobuf.Struct
-	428, // 184: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28543:type_name -> google.protobuf.ListValue
-	429, // 185: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28544:type_name -> google.protobuf.Struct
-	429, // 186: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28545:type_name -> google.protobuf.Struct
-	429, // 187: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28546:type_name -> google.protobuf.Struct
-	429, // 188: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28547:type_name -> google.protobuf.Struct
-	429, // 189: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28548:type_name -> google.protobuf.Struct
-	428, // 190: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27389.eamvt28555:type_name -> google.protobuf.ListValue
-	429, // 191: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27389.eamvt28556:type_name -> google.protobuf.Struct
-	429, // 192: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27389.eamvt28557:type_name -> google.protobuf.Struct
-	429, // 193: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27393.eamvt28571:type_name -> google.protobuf.Struct
-	429, // 194: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28618:type_name -> google.protobuf.Struct
-	429, // 195: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28619:type_name -> google.protobuf.Struct
-	429, // 196: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28620:type_name -> google.protobuf.Struct
-	428, // 197: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28621:type_name -> google.protobuf.ListValue
-	428, // 198: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28623:type_name -> google.protobuf.ListValue
-	429, // 199: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28624:type_name -> google.protobuf.Struct
-	428, // 200: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28626:type_name -> google.protobuf.ListValue
-	428, // 201: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28627:type_name -> google.protobuf.ListValue
-	428, // 202: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28628:type_name -> google.protobuf.ListValue
-	429, // 203: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28629:type_name -> google.protobuf.Struct
-	429, // 204: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27402.eamvt28650:type_name -> google.protobuf.Struct
-	429, // 205: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27407.eamvt28664:type_name -> google.protobuf.Struct
-	387, // 206: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27423.eamvt28670:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27422
-	388, // 207: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27423.eamvt28672:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27421
-	388, // 208: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27422.eamvt28669:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27421
-	391, // 209: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27426.eamvt28680:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27425
-	394, // 210: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27429.eamvt28690:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27428
-	397, // 211: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27432.eamvt28701:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27431
-	400, // 212: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28002.eamvt28714:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28003
-	400, // 213: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28005.eamvt28722:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28003
-	400, // 214: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28007.eamvt28727:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28003
-	407, // 215: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28009.eamvt28731:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28010
-	428, // 216: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV31038.eamvt31128:type_name -> google.protobuf.ListValue
-	429, // 217: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27410.eamvt28758:type_name -> google.protobuf.Struct
-	429, // 218: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27412.eamvt28769:type_name -> google.protobuf.Struct
-	424, // 219: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27439.eamvt72031:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27440
-	425, // 220: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27439.eamvt72032:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27441
-	221, // [221:221] is the sub-list for method output_type
-	221, // [221:221] is the sub-list for method input_type
-	221, // [221:221] is the sub-list for extension type_name
-	221, // [221:221] is the sub-list for extension extendee
-	0,   // [0:221] is the sub-list for field type_name
+	429, // 1: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27002.eamvt28811:type_name -> google.protobuf.Struct
+	429, // 2: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27006.eamvt27023:type_name -> google.protobuf.Struct
+	428, // 3: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27033:type_name -> google.protobuf.ListValue
+	428, // 4: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27034:type_name -> google.protobuf.ListValue
+	428, // 5: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt27035:type_name -> google.protobuf.ListValue
+	428, // 6: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010.eamvt31147:type_name -> google.protobuf.ListValue
+	428, // 7: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27012.eamvt31145:type_name -> google.protobuf.ListValue
+	429, // 8: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27012.eamvt31146:type_name -> google.protobuf.Struct
+	429, // 9: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27044:type_name -> google.protobuf.Struct
+	428, // 10: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27045:type_name -> google.protobuf.ListValue
+	428, // 11: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27046:type_name -> google.protobuf.ListValue
+	429, // 12: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27048:type_name -> google.protobuf.Struct
+	428, // 13: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt27049:type_name -> google.protobuf.ListValue
+	428, // 14: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt28710:type_name -> google.protobuf.ListValue
+	428, // 15: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021.eamvt28711:type_name -> google.protobuf.ListValue
+	428, // 16: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27022.eamvt27056:type_name -> google.protobuf.ListValue
+	428, // 17: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27025.eamvt27064:type_name -> google.protobuf.ListValue
+	428, // 18: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27026.eamvt27065:type_name -> google.protobuf.ListValue
+	428, // 19: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV31039.eamvt31139:type_name -> google.protobuf.ListValue
+	428, // 20: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV31039.eamvt31140:type_name -> google.protobuf.ListValue
+	429, // 21: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV31039.eamvt31142:type_name -> google.protobuf.Struct
+	428, // 22: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27028.eamvt27073:type_name -> google.protobuf.ListValue
+	429, // 23: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27028.eamvt31150:type_name -> google.protobuf.Struct
+	428, // 24: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.eamvt27077:type_name -> google.protobuf.ListValue
+	428, // 25: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029.eamvt27078:type_name -> google.protobuf.ListValue
+	428, // 26: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27030.eamvt27086:type_name -> google.protobuf.ListValue
+	428, // 27: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27030.eamvt27416:type_name -> google.protobuf.ListValue
+	428, // 28: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033.eamvt27091:type_name -> google.protobuf.ListValue
+	428, // 29: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033.eamvt27146:type_name -> google.protobuf.ListValue
+	429, // 30: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036.eamvt27101:type_name -> google.protobuf.Struct
+	429, // 31: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036.eamvt27102:type_name -> google.protobuf.Struct
+	429, // 32: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27039.eamvt27118:type_name -> google.protobuf.Struct
+	428, // 33: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27038.eamvt27112:type_name -> google.protobuf.ListValue
+	428, // 34: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27042.eamvt27122:type_name -> google.protobuf.ListValue
+	429, // 35: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046.eamvt27143:type_name -> google.protobuf.Struct
+	428, // 36: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046.eamvt27144:type_name -> google.protobuf.ListValue
+	429, // 37: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049.eamvt27156:type_name -> google.protobuf.Struct
+	428, // 38: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049.eamvt27157:type_name -> google.protobuf.ListValue
+	429, // 39: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27049.eamvt27158:type_name -> google.protobuf.Struct
+	428, // 40: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27051.eamvt27162:type_name -> google.protobuf.ListValue
+	429, // 41: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27051.eamvt27163:type_name -> google.protobuf.Struct
+	429, // 42: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27055.eamvt27175:type_name -> google.protobuf.Struct
+	428, // 43: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27055.eamvt27176:type_name -> google.protobuf.ListValue
+	428, // 44: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27057.eamvt27179:type_name -> google.protobuf.ListValue
+	429, // 45: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27059.eamvt27182:type_name -> google.protobuf.Struct
+	56,  // 46: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27077.eamvt27309:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27065
+	57,  // 47: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27065.eamvt27237:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27063
+	58,  // 48: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27065.eamvt27238:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27064
+	62,  // 49: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27078.eamvt27311:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27067
+	63,  // 50: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27067.eamvt27249:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27066
+	68,  // 51: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27079.eamvt27313:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27070
+	69,  // 52: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27070.eamvt27267:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27068
+	70,  // 53: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27070.eamvt27268:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27069
+	74,  // 54: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27315:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
+	74,  // 55: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27316:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
+	74,  // 56: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27317:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
+	74,  // 57: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27318:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
+	75,  // 58: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27080.eamvt27319:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27073
+	76,  // 59: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27073.eamvt27283:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27072
+	74,  // 60: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27081.eamvt27323:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27071
+	82,  // 61: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27082.eamvt27325:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27076
+	83,  // 62: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27076.eamvt27307:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27074
+	84,  // 63: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27076.eamvt27308:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27075
+	82,  // 64: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27083.eamvt27328:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27076
+	94,  // 65: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27104.eamvt27409:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27103
+	97,  // 66: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27106.eamvt27414:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27105
+	100, // 67: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27109.eamvt27426:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27112
+	101, // 68: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27112.eamvt27435:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27113
+	105, // 69: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27111.eamvt27429:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27114
+	108, // 70: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27117.eamvt27452:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27118
+	101, // 71: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27118.eamvt27458:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27113
+	109, // 72: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27118.eamvt27459:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27119
+	114, // 73: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27126.eamvt27495:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127
+	115, // 74: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127.eamvt27501:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27128
+	115, // 75: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127.eamvt27502:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27128
+	116, // 76: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127.eamvt27503:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27129
+	117, // 77: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27127.eamvt27504:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27130
+	124, // 78: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27137.eamvt27560:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27133
+	125, // 79: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27133.eamvt27539:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27131
+	126, // 80: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27133.eamvt27540:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27132
+	131, // 81: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27140.eamvt27565:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27138
+	134, // 82: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27147.eamvt27599:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27143
+	135, // 83: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27143.eamvt27581:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27141
+	136, // 84: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27143.eamvt27582:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27142
+	141, // 85: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27150.eamvt27604:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27148
+	145, // 86: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27156.eamvt27628:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27153
+	146, // 87: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27153.eamvt27618:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27152
+	150, // 88: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27159.eamvt27633:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27157
+	153, // 89: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27164.eamvt27654:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27161
+	154, // 90: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27161.eamvt27644:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27160
+	158, // 91: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27167.eamvt27659:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27165
+	161, // 92: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27172.eamvt27680:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27169
+	162, // 93: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27169.eamvt27670:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27168
+	166, // 94: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27175.eamvt27685:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27173
+	169, // 95: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27182.eamvt27721:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27178
+	170, // 96: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27178.eamvt27702:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27176
+	171, // 97: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27178.eamvt27703:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27177
+	176, // 98: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27185.eamvt27726:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27183
+	180, // 99: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27195.eamvt27776:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27190
+	181, // 100: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27190.eamvt27750:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27187
+	182, // 101: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27190.eamvt27751:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27188
+	183, // 102: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27190.eamvt27752:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27189
+	189, // 103: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27198.eamvt27781:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27196
+	193, // 104: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27206.eamvt27820:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27202
+	194, // 105: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27202.eamvt27801:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27200
+	195, // 106: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27202.eamvt27802:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27201
+	200, // 107: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27209.eamvt27825:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27207
+	204, // 108: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27219.eamvt27873:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27214
+	205, // 109: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27214.eamvt27848:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27211
+	206, // 110: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27214.eamvt27849:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27212
+	207, // 111: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27214.eamvt27850:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27213
+	213, // 112: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27222.eamvt27878:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27220
+	217, // 113: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27230.eamvt27913:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27226
+	218, // 114: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27226.eamvt27896:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27224
+	219, // 115: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27226.eamvt27897:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27225
+	224, // 116: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27233.eamvt27918:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27231
+	227, // 117: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27240.eamvt27950:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27236
+	228, // 118: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27236.eamvt27933:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27234
+	229, // 119: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27236.eamvt27934:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27235
+	234, // 120: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27243.eamvt27955:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27241
+	238, // 121: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27251.eamvt27992:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27247
+	239, // 122: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27247.eamvt27974:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27245
+	240, // 123: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27247.eamvt27975:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27246
+	245, // 124: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27254.eamvt27997:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27252
+	249, // 125: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27264.eamvt28055:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27259
+	250, // 126: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27259.eamvt28025:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27256
+	251, // 127: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27259.eamvt28026:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27257
+	252, // 128: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27259.eamvt28027:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27258
+	258, // 129: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27267.eamvt28060:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27265
+	261, // 130: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27274.eamvt28092:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27270
+	262, // 131: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27270.eamvt28075:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27268
+	263, // 132: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27270.eamvt28076:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27269
+	268, // 133: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27277.eamvt28097:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27275
+	271, // 134: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27290.eamvt28163:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283
+	272, // 135: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28125:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27278
+	273, // 136: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28126:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27279
+	274, // 137: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28127:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27280
+	275, // 138: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28128:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27281
+	276, // 139: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27283.eamvt28129:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27282
+	284, // 140: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27293.eamvt28168:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27291
+	287, // 141: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27303.eamvt28184:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27301
+	288, // 142: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27303.eamvt28185:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27302
+	293, // 143: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27308.eamvt28196:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27307
+	296, // 144: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27311.eamvt28203:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27310
+	302, // 145: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27317.eamvt28218:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27316
+	305, // 146: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28237:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27328
+	305, // 147: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28389:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27328
+	305, // 148: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28390:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27328
+	428, // 149: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28600:type_name -> google.protobuf.ListValue
+	306, // 150: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27327.eamvt28252:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27329
+	309, // 151: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27332.eamvt28262:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27331
+	310, // 152: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27332.eamvt28264:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
+	310, // 153: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27331.eamvt28260:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
+	310, // 154: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27334.eamvt28269:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
+	310, // 155: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27336.eamvt28278:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
+	318, // 156: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27341.eamvt28301:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27340
+	318, // 157: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27341.eamvt28302:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27340
+	338, // 158: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27362.eamvt28410:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27361
+	339, // 159: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27362.eamvt28411:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27360
+	342, // 160: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27367.eamvt28426:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27364
+	343, // 161: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27367.eamvt28430:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27366
+	310, // 162: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27364.eamvt28415:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27330
+	344, // 163: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27366.eamvt28421:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27365
+	347, // 164: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27370.eamvt28445:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27369
+	429, // 165: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28458:type_name -> google.protobuf.Struct
+	428, // 166: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28459:type_name -> google.protobuf.ListValue
+	428, // 167: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28460:type_name -> google.protobuf.ListValue
+	428, // 168: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28461:type_name -> google.protobuf.ListValue
+	428, // 169: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27374.eamvt28462:type_name -> google.protobuf.ListValue
+	429, // 170: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27375.eamvt28465:type_name -> google.protobuf.Struct
+	429, // 171: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27377.eamvt28473:type_name -> google.protobuf.Struct
+	429, // 172: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27376.eamvt28467:type_name -> google.protobuf.Struct
+	428, // 173: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27376.eamvt28468:type_name -> google.protobuf.ListValue
+	428, // 174: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27376.eamvt28469:type_name -> google.protobuf.ListValue
+	429, // 175: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27376.eamvt28470:type_name -> google.protobuf.Struct
+	429, // 176: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27379.eamvt28487:type_name -> google.protobuf.Struct
+	428, // 177: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27379.eamvt28488:type_name -> google.protobuf.ListValue
+	428, // 178: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27379.eamvt28489:type_name -> google.protobuf.ListValue
+	429, // 179: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27379.eamvt28490:type_name -> google.protobuf.Struct
+	429, // 180: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27381.eamvt28495:type_name -> google.protobuf.Struct
+	429, // 181: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27383.eamvt28500:type_name -> google.protobuf.Struct
+	429, // 182: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27385.eamvt28512:type_name -> google.protobuf.Struct
+	428, // 183: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27385.eamvt28513:type_name -> google.protobuf.ListValue
+	429, // 184: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27390.eamvt28560:type_name -> google.protobuf.Struct
+	428, // 185: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28543:type_name -> google.protobuf.ListValue
+	429, // 186: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28544:type_name -> google.protobuf.Struct
+	429, // 187: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28545:type_name -> google.protobuf.Struct
+	429, // 188: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28546:type_name -> google.protobuf.Struct
+	429, // 189: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28547:type_name -> google.protobuf.Struct
+	429, // 190: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27387.eamvt28548:type_name -> google.protobuf.Struct
+	428, // 191: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27389.eamvt28555:type_name -> google.protobuf.ListValue
+	429, // 192: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27389.eamvt28556:type_name -> google.protobuf.Struct
+	429, // 193: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27389.eamvt28557:type_name -> google.protobuf.Struct
+	429, // 194: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27393.eamvt28571:type_name -> google.protobuf.Struct
+	429, // 195: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28618:type_name -> google.protobuf.Struct
+	429, // 196: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28619:type_name -> google.protobuf.Struct
+	429, // 197: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28620:type_name -> google.protobuf.Struct
+	428, // 198: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28621:type_name -> google.protobuf.ListValue
+	428, // 199: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28623:type_name -> google.protobuf.ListValue
+	429, // 200: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28624:type_name -> google.protobuf.Struct
+	428, // 201: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28626:type_name -> google.protobuf.ListValue
+	428, // 202: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28627:type_name -> google.protobuf.ListValue
+	428, // 203: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28628:type_name -> google.protobuf.ListValue
+	429, // 204: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397.eamvt28629:type_name -> google.protobuf.Struct
+	429, // 205: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27402.eamvt28650:type_name -> google.protobuf.Struct
+	429, // 206: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27407.eamvt28664:type_name -> google.protobuf.Struct
+	387, // 207: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27423.eamvt28670:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27422
+	388, // 208: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27423.eamvt28672:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27421
+	388, // 209: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27422.eamvt28669:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27421
+	391, // 210: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27426.eamvt28680:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27425
+	394, // 211: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27429.eamvt28690:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27428
+	397, // 212: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27432.eamvt28701:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27431
+	400, // 213: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28002.eamvt28714:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28003
+	400, // 214: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28005.eamvt28722:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28003
+	400, // 215: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28007.eamvt28727:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28003
+	407, // 216: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28009.eamvt28731:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV28010
+	428, // 217: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV31038.eamvt31128:type_name -> google.protobuf.ListValue
+	429, // 218: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27410.eamvt28758:type_name -> google.protobuf.Struct
+	429, // 219: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27412.eamvt28769:type_name -> google.protobuf.Struct
+	424, // 220: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27439.eamvt72031:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27440
+	425, // 221: community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27439.eamvt72032:type_name -> community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27441
+	222, // [222:222] is the sub-list for method output_type
+	222, // [222:222] is the sub-list for method input_type
+	222, // [222:222] is the sub-list for extension type_name
+	222, // [222:222] is the sub-list for extension extendee
+	0,   // [0:222] is the sub-list for field type_name
 }
 
 func init() { file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_init() }
