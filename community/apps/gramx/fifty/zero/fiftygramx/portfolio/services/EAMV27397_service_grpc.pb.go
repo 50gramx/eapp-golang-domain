@@ -25,6 +25,8 @@ const (
 	EAMV27397DiscoverService_EAMC27213_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27213"
 	EAMV27397DiscoverService_EAMC27214_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27214"
 	EAMV27397DiscoverService_EAMC27215_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27215"
+	EAMV27397DiscoverService_EAMC27300_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27300"
+	EAMV27397DiscoverService_EAMC27301_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27301"
 	EAMV27397DiscoverService_EAMC27216_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27216"
 	EAMV27397DiscoverService_EAMC27217_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27217"
 	EAMV27397DiscoverService_EAMC27218_FullMethodName = "/community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27397DiscoverService/EAMC27218"
@@ -41,6 +43,8 @@ type EAMV27397DiscoverServiceClient interface {
 	EAMC27213(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error)
 	EAMC27214(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error)
 	EAMC27215(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error)
+	EAMC27300(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error)
+	EAMC27301(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error)
 	EAMC27216(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error)
 	EAMC27217(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error)
 	EAMC27218(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error)
@@ -106,6 +110,26 @@ func (c *eAMV27397DiscoverServiceClient) EAMC27215(ctx context.Context, in *enti
 	return out, nil
 }
 
+func (c *eAMV27397DiscoverServiceClient) EAMC27300(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(entities.EAMV27397)
+	err := c.cc.Invoke(ctx, EAMV27397DiscoverService_EAMC27300_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *eAMV27397DiscoverServiceClient) EAMC27301(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(entities.EAMV27397)
+	err := c.cc.Invoke(ctx, EAMV27397DiscoverService_EAMC27301_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *eAMV27397DiscoverServiceClient) EAMC27216(ctx context.Context, in *entities.EAMV27396, opts ...grpc.CallOption) (*entities.EAMV27397, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(entities.EAMV27397)
@@ -165,6 +189,8 @@ type EAMV27397DiscoverServiceServer interface {
 	EAMC27213(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error)
 	EAMC27214(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error)
 	EAMC27215(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error)
+	EAMC27300(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error)
+	EAMC27301(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error)
 	EAMC27216(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error)
 	EAMC27217(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error)
 	EAMC27218(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error)
@@ -194,6 +220,12 @@ func (UnimplementedEAMV27397DiscoverServiceServer) EAMC27214(context.Context, *e
 }
 func (UnimplementedEAMV27397DiscoverServiceServer) EAMC27215(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method EAMC27215 not implemented")
+}
+func (UnimplementedEAMV27397DiscoverServiceServer) EAMC27300(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method EAMC27300 not implemented")
+}
+func (UnimplementedEAMV27397DiscoverServiceServer) EAMC27301(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method EAMC27301 not implemented")
 }
 func (UnimplementedEAMV27397DiscoverServiceServer) EAMC27216(context.Context, *entities.EAMV27396) (*entities.EAMV27397, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method EAMC27216 not implemented")
@@ -322,6 +354,42 @@ func _EAMV27397DiscoverService_EAMC27215_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _EAMV27397DiscoverService_EAMC27300_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(entities.EAMV27396)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(EAMV27397DiscoverServiceServer).EAMC27300(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: EAMV27397DiscoverService_EAMC27300_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(EAMV27397DiscoverServiceServer).EAMC27300(ctx, req.(*entities.EAMV27396))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _EAMV27397DiscoverService_EAMC27301_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(entities.EAMV27396)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(EAMV27397DiscoverServiceServer).EAMC27301(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: EAMV27397DiscoverService_EAMC27301_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(EAMV27397DiscoverServiceServer).EAMC27301(ctx, req.(*entities.EAMV27396))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _EAMV27397DiscoverService_EAMC27216_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(entities.EAMV27396)
 	if err := dec(in); err != nil {
@@ -438,6 +506,14 @@ var EAMV27397DiscoverService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "EAMC27215",
 			Handler:    _EAMV27397DiscoverService_EAMC27215_Handler,
+		},
+		{
+			MethodName: "EAMC27300",
+			Handler:    _EAMV27397DiscoverService_EAMC27300_Handler,
+		},
+		{
+			MethodName: "EAMC27301",
+			Handler:    _EAMV27397DiscoverService_EAMC27301_Handler,
 		},
 		{
 			MethodName: "EAMC27216",
