@@ -857,6 +857,7 @@ func (x *EAMV27012) GetEamvt31146() *structpb.Struct {
 type EAMV27020 struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Eamvt27043    string                 `protobuf:"bytes,1,opt,name=eamvt27043,proto3" json:"eamvt27043,omitempty"`
+	Eamvt72051    string                 `protobuf:"bytes,2,opt,name=eamvt72051,proto3" json:"eamvt72051,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -894,6 +895,13 @@ func (*EAMV27020) Descriptor() ([]byte, []int) {
 func (x *EAMV27020) GetEamvt27043() string {
 	if x != nil {
 		return x.Eamvt27043
+	}
+	return ""
+}
+
+func (x *EAMV27020) GetEamvt72051() string {
+	if x != nil {
+		return x.Eamvt72051
 	}
 	return ""
 }
@@ -30064,11 +30072,14 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt31145\x127\n" +
 	"\n" +
 	"eamvt31146\x18\x05 \x01(\v2\x17.google.protobuf.StructR\n" +
-	"eamvt31146\"+\n" +
+	"eamvt31146\"K\n" +
 	"\tEAMV27020\x12\x1e\n" +
 	"\n" +
 	"eamvt27043\x18\x01 \x01(\tR\n" +
-	"eamvt27043\"\x89\x04\n" +
+	"eamvt27043\x12\x1e\n" +
+	"\n" +
+	"eamvt72051\x18\x02 \x01(\tR\n" +
+	"eamvt72051\"\x89\x04\n" +
 	"\tEAMV27021\x127\n" +
 	"\n" +
 	"eamvt27044\x18\x01 \x01(\v2\x17.google.protobuf.StructR\n" +
