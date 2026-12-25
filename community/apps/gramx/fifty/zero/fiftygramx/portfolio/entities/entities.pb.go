@@ -21203,6 +21203,7 @@ type EAMV27331 struct {
 	Eamvt28259    string                 `protobuf:"bytes,1,opt,name=eamvt28259,proto3" json:"eamvt28259,omitempty"`
 	Eamvt28260    []*EAMV27330           `protobuf:"bytes,2,rep,name=eamvt28260,proto3" json:"eamvt28260,omitempty"`
 	Eamvt28261    string                 `protobuf:"bytes,3,opt,name=eamvt28261,proto3" json:"eamvt28261,omitempty"`
+	Eamvt72082    string                 `protobuf:"bytes,4,opt,name=eamvt72082,proto3" json:"eamvt72082,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -21254,6 +21255,13 @@ func (x *EAMV27331) GetEamvt28260() []*EAMV27330 {
 func (x *EAMV27331) GetEamvt28261() string {
 	if x != nil {
 		return x.Eamvt28261
+	}
+	return ""
+}
+
+func (x *EAMV27331) GetEamvt72082() string {
+	if x != nil {
+		return x.Eamvt72082
 	}
 	return ""
 }
@@ -23937,6 +23945,7 @@ type EAMV27366 struct {
 	Eamvt28422    string                 `protobuf:"bytes,3,opt,name=eamvt28422,proto3" json:"eamvt28422,omitempty"`
 	Eamvt28423    string                 `protobuf:"bytes,4,opt,name=eamvt28423,proto3" json:"eamvt28423,omitempty"`
 	Eamvt28424    string                 `protobuf:"bytes,5,opt,name=eamvt28424,proto3" json:"eamvt28424,omitempty"`
+	Eamvt72083    string                 `protobuf:"bytes,6,opt,name=eamvt72083,proto3" json:"eamvt72083,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -24002,6 +24011,13 @@ func (x *EAMV27366) GetEamvt28423() string {
 func (x *EAMV27366) GetEamvt28424() string {
 	if x != nil {
 		return x.Eamvt28424
+	}
+	return ""
+}
+
+func (x *EAMV27366) GetEamvt72083() string {
+	if x != nil {
+		return x.Eamvt72083
 	}
 	return ""
 }
@@ -34442,7 +34458,7 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt28264\x12\x1e\n" +
 	"\n" +
 	"eamvt28265\x18\x04 \x01(\tR\n" +
-	"eamvt28265\"\xac\x01\n" +
+	"eamvt28265\"\xcc\x01\n" +
 	"\tEAMV27331\x12\x1e\n" +
 	"\n" +
 	"eamvt28259\x18\x01 \x01(\tR\n" +
@@ -34452,7 +34468,10 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt28260\x12\x1e\n" +
 	"\n" +
 	"eamvt28261\x18\x03 \x01(\tR\n" +
-	"eamvt28261\"K\n" +
+	"eamvt28261\x12\x1e\n" +
+	"\n" +
+	"eamvt72082\x18\x04 \x01(\tR\n" +
+	"eamvt72082\"K\n" +
 	"\tEAMV27330\x12\x1e\n" +
 	"\n" +
 	"eamvt28257\x18\x01 \x01(\tR\n" +
@@ -35031,7 +35050,7 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt28416\x12\x1e\n" +
 	"\n" +
 	"eamvt28417\x18\x04 \x01(\tR\n" +
-	"eamvt28417\"\xec\x01\n" +
+	"eamvt28417\"\x8c\x02\n" +
 	"\tEAMV27366\x12\x1e\n" +
 	"\n" +
 	"eamvt28420\x18\x01 \x01(\tR\n" +
@@ -35047,7 +35066,10 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt28423\x12\x1e\n" +
 	"\n" +
 	"eamvt28424\x18\x05 \x01(\tR\n" +
-	"eamvt28424\"K\n" +
+	"eamvt28424\x12\x1e\n" +
+	"\n" +
+	"eamvt72083\x18\x06 \x01(\tR\n" +
+	"eamvt72083\"K\n" +
 	"\tEAMV27365\x12\x1e\n" +
 	"\n" +
 	"eamvt28418\x18\x01 \x01(\tR\n" +
