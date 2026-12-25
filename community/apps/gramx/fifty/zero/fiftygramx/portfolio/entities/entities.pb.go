@@ -1030,6 +1030,7 @@ type EAMV27022 struct {
 	Eamvt27054    string                 `protobuf:"bytes,4,opt,name=eamvt27054,proto3" json:"eamvt27054,omitempty"`
 	Eamvt27055    string                 `protobuf:"bytes,5,opt,name=eamvt27055,proto3" json:"eamvt27055,omitempty"`
 	Eamvt27056    *structpb.ListValue    `protobuf:"bytes,6,opt,name=eamvt27056,proto3" json:"eamvt27056,omitempty"`
+	Eamvt72053    string                 `protobuf:"bytes,7,opt,name=eamvt72053,proto3" json:"eamvt72053,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -1104,6 +1105,13 @@ func (x *EAMV27022) GetEamvt27056() *structpb.ListValue {
 		return x.Eamvt27056
 	}
 	return nil
+}
+
+func (x *EAMV27022) GetEamvt72053() string {
+	if x != nil {
+		return x.Eamvt72053
+	}
+	return ""
 }
 
 type EAMV27023 struct {
@@ -30119,7 +30127,7 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"\n" +
 	"eamvt28810\x18\n" +
 	" \x01(\bR\n" +
-	"eamvt28810\"\xe7\x01\n" +
+	"eamvt28810\"\x87\x02\n" +
 	"\tEAMV27022\x12\x1e\n" +
 	"\n" +
 	"eamvt27051\x18\x01 \x01(\tR\n" +
@@ -30138,7 +30146,10 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt27055\x12:\n" +
 	"\n" +
 	"eamvt27056\x18\x06 \x01(\v2\x1a.google.protobuf.ListValueR\n" +
-	"eamvt27056\"k\n" +
+	"eamvt27056\x12\x1e\n" +
+	"\n" +
+	"eamvt72053\x18\a \x01(\tR\n" +
+	"eamvt72053\"k\n" +
 	"\tEAMV27023\x12\x1e\n" +
 	"\n" +
 	"eamvt27057\x18\x01 \x01(\tR\n" +
