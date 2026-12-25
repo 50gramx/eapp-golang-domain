@@ -3004,6 +3004,7 @@ type EAMV27048 struct {
 	Eamvt27153    string                 `protobuf:"bytes,2,opt,name=eamvt27153,proto3" json:"eamvt27153,omitempty"`
 	Eamvt27154    string                 `protobuf:"bytes,3,opt,name=eamvt27154,proto3" json:"eamvt27154,omitempty"`
 	Eamvt27155    string                 `protobuf:"bytes,4,opt,name=eamvt27155,proto3" json:"eamvt27155,omitempty"`
+	Eamvt72084    string                 `protobuf:"bytes,5,opt,name=eamvt72084,proto3" json:"eamvt72084,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -3062,6 +3063,13 @@ func (x *EAMV27048) GetEamvt27154() string {
 func (x *EAMV27048) GetEamvt27155() string {
 	if x != nil {
 		return x.Eamvt27155
+	}
+	return ""
+}
+
+func (x *EAMV27048) GetEamvt72084() string {
+	if x != nil {
+		return x.Eamvt72084
 	}
 	return ""
 }
@@ -30976,7 +30984,7 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt27158\x12\x1e\n" +
 	"\n" +
 	"eamvt27159\x18\x04 \x01(\tR\n" +
-	"eamvt27159\"\x8b\x01\n" +
+	"eamvt27159\"\xab\x01\n" +
 	"\tEAMV27048\x12\x1e\n" +
 	"\n" +
 	"eamvt27152\x18\x01 \x01(\tR\n" +
@@ -30989,7 +30997,10 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt27154\x12\x1e\n" +
 	"\n" +
 	"eamvt27155\x18\x04 \x01(\tR\n" +
-	"eamvt27155\"K\n" +
+	"eamvt27155\x12\x1e\n" +
+	"\n" +
+	"eamvt72084\x18\x05 \x01(\tR\n" +
+	"eamvt72084\"K\n" +
 	"\tEAMV27050\x12\x1e\n" +
 	"\n" +
 	"eamvt27160\x18\x01 \x01(\tR\n" +
