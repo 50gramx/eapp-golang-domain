@@ -1031,6 +1031,9 @@ type EAMV27022 struct {
 	Eamvt27055    string                 `protobuf:"bytes,5,opt,name=eamvt27055,proto3" json:"eamvt27055,omitempty"`
 	Eamvt27056    *structpb.ListValue    `protobuf:"bytes,6,opt,name=eamvt27056,proto3" json:"eamvt27056,omitempty"`
 	Eamvt72053    string                 `protobuf:"bytes,7,opt,name=eamvt72053,proto3" json:"eamvt72053,omitempty"`
+	Eamvt73510    string                 `protobuf:"bytes,8,opt,name=eamvt73510,proto3" json:"eamvt73510,omitempty"`
+	Eamvt73511    string                 `protobuf:"bytes,9,opt,name=eamvt73511,proto3" json:"eamvt73511,omitempty"`
+	Eamvt73512    string                 `protobuf:"bytes,10,opt,name=eamvt73512,proto3" json:"eamvt73512,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -1110,6 +1113,27 @@ func (x *EAMV27022) GetEamvt27056() *structpb.ListValue {
 func (x *EAMV27022) GetEamvt72053() string {
 	if x != nil {
 		return x.Eamvt72053
+	}
+	return ""
+}
+
+func (x *EAMV27022) GetEamvt73510() string {
+	if x != nil {
+		return x.Eamvt73510
+	}
+	return ""
+}
+
+func (x *EAMV27022) GetEamvt73511() string {
+	if x != nil {
+		return x.Eamvt73511
+	}
+	return ""
+}
+
+func (x *EAMV27022) GetEamvt73512() string {
+	if x != nil {
+		return x.Eamvt73512
 	}
 	return ""
 }
@@ -33307,7 +33331,7 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"\n" +
 	"eamvt28810\x18\n" +
 	" \x01(\bR\n" +
-	"eamvt28810\"\x87\x02\n" +
+	"eamvt28810\"\xe7\x02\n" +
 	"\tEAMV27022\x12\x1e\n" +
 	"\n" +
 	"eamvt27051\x18\x01 \x01(\tR\n" +
@@ -33329,7 +33353,17 @@ const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities_proto_r
 	"eamvt27056\x12\x1e\n" +
 	"\n" +
 	"eamvt72053\x18\a \x01(\tR\n" +
-	"eamvt72053\"k\n" +
+	"eamvt72053\x12\x1e\n" +
+	"\n" +
+	"eamvt73510\x18\b \x01(\tR\n" +
+	"eamvt73510\x12\x1e\n" +
+	"\n" +
+	"eamvt73511\x18\t \x01(\tR\n" +
+	"eamvt73511\x12\x1e\n" +
+	"\n" +
+	"eamvt73512\x18\n" +
+	" \x01(\tR\n" +
+	"eamvt73512\"k\n" +
 	"\tEAMV27023\x12\x1e\n" +
 	"\n" +
 	"eamvt27057\x18\x01 \x01(\tR\n" +
